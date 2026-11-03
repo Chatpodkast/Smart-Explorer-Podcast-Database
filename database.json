@@ -36,6 +36,7 @@
     "1HHXw6k59YPDXy9wDuIwZR9jls5JYUEAx": {
       "name": "העלאות חברי הקבוצה",
       "subFolders": [
+        "1qBiJNpVf5rk0zVTn8S-3IYvI3QSdMs3K",
         "1XxRYIV-6voGjVox47NrXQ2Tq_eFH3_3b"
       ],
       "files": [],
@@ -632,6 +633,217 @@
         "1c-Z7C5bVWmuM7vdNrQKknt-uCNYFy1xd"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1qBiJNpVf5rk0zVTn8S-3IYvI3QSdMs3K": {
+      "name": "עושים תוכנה",
+      "subFolders": [],
+      "files": [
+        "14doDmM7Vw_KmDiNX_X516eNaW32OEzDK",
+        "1QaEAeavuYiLt4f5bZn6Y8i3JqYJw9xFP",
+        "1_r2UGmX4oYTJq9C17_p7W3OONBM65hnO",
+        "1-S_4sSQfbm_VGT_IvJ8e6UijX4rjwS4a",
+        "12V57cfNLsiAr1W2lFgBYxdNfIYOI0aSt",
+        "1FlrRk9bLcvvFAsEO_hq8smLVApHKrF8D",
+        "1Om0Rr8QAO-e0AHU9L8hddUzE4KQTR3YT",
+        "1WR3o4YHbA7xkbJnxPsz_ZIWAK2hJQ1kT",
+        "1YDcaSel17_tl6bV5cHQCV1kR1i_1Jzm_",
+        "1iTQzeanbyP9ZQGwVmir3cyBnxD0unzod",
+        "1mkI7wQ6tAyV3OJk_ykVRi6eRPbIPsPh3",
+        "1rqYLdwhCOwZMH-xBMovidjpjyE2l0tl_",
+        "1xZssqVAWzLKylXUNmY0KRKx2lpV_-1RH",
+        "10sKuDBN0A5g0uMw4qbZE9pm3vc7yhTCW",
+        "1387gTffhsClpyYkMDTg0Axfn1XRGhU2j",
+        "14kRrLgk5t5oPwIYqPTwlX9L1etMMz5H8",
+        "16-AwcYB-McCrBdYdG4XfepLw_8qkxeLK",
+        "1D2RRRxOx5pVa2dPA0J6N-ELzVcDx7-Y1",
+        "1FocFqHjC_A4aHp5TkrM-QfNaA_x7uklJ",
+        "1Mv6DsKs_9rkwZM1i_LXZYelVqwAU4lQB",
+        "1TvhJL1GEJSKyg7Ps2ntRXLVMSr01PfWG",
+        "1XeAs_1vAhvstTm0qh3PsYFWcR7EOXy3N",
+        "1iyD-Nt2q0n7cYdIgnoakikJ310jXMEg0",
+        "1-0EYgaSjfLJ78D8Qnburm43-IcXrmQHE",
+        "11DP176B7qkDBYtxJqD5Uw4ZnN5mz_s5-",
+        "12UMss3K3JauK_czittD2_e2nnuhwNVHY",
+        "13ODnpECMkko53CY6HSCmSTBOLdUr52up",
+        "17jFez9KvPmfFZ7strstdAlvs_D4UIr5B",
+        "1CB1N7sNRQONcnYvobBDp1rsGcaZOVYdB",
+        "1JJsLmN0hEaN4Saj0nxUMKGXnkFOahgi8",
+        "1SgHijwuxwhE09_hwfbmMtNqi_cPzR4XJ",
+        "1jCTg_tqAuaYlFry6g1kKaXqvmpUEj9gD",
+        "1xsRUpIFjOyZYlrZ-cgXrCoW6xKfymMWN",
+        "18DgVQ_sYq4dgKLcYwtg_s6Hxwle4Ftkd",
+        "1IjJl_hZ1we1ae1z29h-5s27ePE-om4xd",
+        "1KPTeaCpVcScqLIcT9_bPRNB7CdoiGSG3",
+        "1W22RsJ4NcSxyvgZgt5leqtdpOThTxomT",
+        "1X3QYrMqmRSYWVnYgbMyENwKu6xWbaMUm",
+        "1YaxcwJRG16qH3nNF_oP4u7SjJXbGLguU",
+        "1anpsNxVDMQfQH8qTgQvOOndqod-eTmYz",
+        "1fQ-0x7Ycyehzwv9yqksttNmI3Ut_ucBx",
+        "1tTt9Jskk2sPD_LFaVq4M69i7VI0YHeuT",
+        "1vo_sF1F-7vRF9Xjcqn2Nz5VlxhiL3RC0",
+        "18yTU8lstHAPwnPujmNBkWPm9Sm9hp81f",
+        "1Cp0_jyDyc91Ix9N4N3pumcpi3ZWcXy6x",
+        "1IIEsth-60RaHLj2iRarWJgwPNK_taj_F",
+        "1WnQuSculFVPRgQ5N9oV0zE48ATmxjAVU",
+        "1a-oawvphb6RUoBtIuVziAf1HMTMQawCd",
+        "1ghhUZCMVam0NVtlfgti3-rhAHifiP77M",
+        "1memaakY_VBZrtUiEiKwYDC0tsM7Ra3l1",
+        "1q_brriPUfcKlDD2NiWsgIagxHs1b4BJg",
+        "1xquMQLZ93FlL5QSZqSE36zOSvNI9jT2b",
+        "1yoCvk9qKRUh9OZI5nYP1zTR4gBB_rjP8",
+        "1Gr09eUBBsK3eMrsPaNflBWx-FJjeu90S",
+        "1HJAuii2ojGVTEzHWHawirMkQ50Ttkxr4",
+        "1JXMAz-sUQ_sT7bGENNMk4MQbTtp34WMf",
+        "1SSS_BX7XbTBJ2JcicdXjnLeasIS4C1Gb",
+        "1StYD-gnignix5leyTBW5YfMEkAKN5Bco",
+        "1Z8tXxdTyiT0hK_mv2V3XwokWQMCP73eG",
+        "1bcSOhQ7CFglcoV6AUUlNaewrTxKeDcYF",
+        "1ld7hvLGaM-m8OK-CdVfx6F0y8-CaoES1",
+        "1wGU8LxAmSBFO3cr642BlTWBovcm_P41d",
+        "1zcON648UmYLxAGwjBTO23cvNNv_ttoK-",
+        "1C9BLl9dhTJZbzTGHvuVRrIXPVVwg5vDj",
+        "1O8myuoPITKtBczQItQFbbD6vED7TNL1E",
+        "1PLj0xosb1VnfDIUmt0H8laIrU9ZSiwQp",
+        "1Q4o3RY96q8sijE_HkcL4Y9LFqHX14L8M",
+        "1VGQP6lsj-ruAOCe9zY_94cvKwq8_5K3H",
+        "1aKQZ3AU69ZGYb9DVmguEdNV9zgbAiZwx",
+        "1amuiYkzIFXYyRe_SpMx2osv5DuYDGvHX",
+        "1fN3-7JnErwVKxQm8GaNX4GIN63gZUvt0",
+        "1lMCgenjKH-O6hwwzQ03N8lIXdN9Vzh1A",
+        "1wGDuIcTgtHZGw6pM5jdlVQBTPWliFNPd",
+        "12wbK7LE_hsRog45eDHeNTmygLU37WVCq",
+        "18f7fOlyXrIzRz8ehFFAcuVpv4EvchwP5",
+        "19Db5N_cUp93iHt9GQsW6XhEqNtoPJSnD",
+        "1EZPP7MimfP-SZdlBOoOx1I3n2DbcDzAF",
+        "1T-y2iZr8U47VB12_glO4bq-4qIo2d9fi",
+        "1ak1tRpTApvY2VbaO7vJeKAVJW5GDa7yg",
+        "1hfhc5sNOjuiG-Np_Hpr7D73Zr2yuj5xK",
+        "1jFqpHkcqyMvxNO0AWmPkvaXuQZptGMa6",
+        "1oCnH6wjdAi63h0SqVx14hTSacZCtSSYM",
+        "1qdLnB8nyc9S_7P7i0uU5uZ7Av0ZhTpfn",
+        "11JfGB2Em7n8JHen7OKcMT_VKfaIk-Avy",
+        "17wB-bAxTilHAcU8jMltKtFAjP6ig7tJI",
+        "18VHeIZJtOyKhHqhLH5lE6u_n12tEVgEi",
+        "1D7Nhdl1nR2-dlKvuzVQSBcNmJpxJVb5S",
+        "1Df9wux7GBjD4cwCbfnLZFpvufO3hkcc3",
+        "1DwwBKsUsSnyiGLFGnSuGOuQm_ROp4Utl",
+        "1FLnyWDyaaiN-adXyhXWmkq28h_7ZJpvU",
+        "1_xd_FKLi_CFEXmDwLRn1kwqt9J18-Yi0",
+        "1eMCJUnaX1Puae3cbQgEHyUBlS_3Spsms",
+        "1wvsTzU4BAz9WPtH2GVF8dpaQCa5Q4Nf6",
+        "1-kyyYDzHSaKz5grHsqemXkqPy6VL8Tnf",
+        "16y0odJkql06_64jE2-0_rtwNrtI30Qh-",
+        "1BtyWqjYT3p-TA7PViDMbqrNyH3fA24Kx",
+        "1L3op6EfRvrvDyCcwrJFM2n3DFNfTC7ir",
+        "1P-bGLQpWq9mM72ohlOadNFamt0wiSZw0",
+        "1QyQ6q9Q3M0Ewy-KgTT8wcxKxRfbBxUwz",
+        "1eJxfpJTJMoxUO9rmjow38A_d9TVjzvVb",
+        "16W52dG6MxzK748P_fpUU3GeSJ8L4Y3PZ",
+        "1QpQ43xpTIJQEG1-1ad-DB0vdpLhdLIYp",
+        "1fWWG1UrOG-TGpPI87DlANgrh7FFKjcYX",
+        "1-tlX5UM_cm-C690r4S9qrWK8HOvYlPkV",
+        "15zQlOzpD0PSnXkgHRgvva0peIBFwkY9I",
+        "16vX8rV_2BKxPuAQF4efqcqw6rDAddu5z",
+        "1Amp9KQA46dwH1Zbdn04z1ODwoMkvMmoX",
+        "1B4yFKwvYCcdOYlgweZl-f1XRmYazgExi",
+        "1HydVsC4GpCq9jtnevamAkUq9XPxiyghg",
+        "1Q6hqu7AORpL-0hPExZKLjmmZ8YIkw54q",
+        "1wEd1jhJoHReqvbyJ2KOM6pdHchs1eLy9",
+        "1xfUEMobmPY9NhQvumakfZ46z7Pdj1k4D",
+        "1zIV6Hp02T4Z15banHY4fZNjHe_CUd0q_",
+        "192IczegY-OKM4be14Omu-dfVKjInTHnQ",
+        "1BevFxSI7rHsoTx3fUX76YsZXWk8bXWlX",
+        "1DEXZAjxnZDaN3FrRU5WVpgvSZAz8qKnQ",
+        "1DGBdnrIakkS0tkRnQENnoiOTIiSfdD1R",
+        "1SEJKcUotlaVW6wxpbm7Jbz1j3xhjwGIO",
+        "1WQfosyOvADaYI4vYugyVMLM_tCuYCAQK",
+        "1daaakUppyYIZxdFOqW0eIIOn21EmINIo",
+        "1dgSADrM55IiICisd7r7KIM6A6SZAscNz",
+        "1evjfpFF5IE4Ey6Uogp0qnfqdNzY83aCM",
+        "1upZ14hXCzBuihlr8iP1vXDkIBuAh0j-P",
+        "15AFpHQblRRU-HG1I3uww_dhCuuGZwbCR",
+        "1F40so3KBaAMcZ89M2UDDp80uuJGNlv8h",
+        "1HSSWQaqRY4YXzpiHk9PY62J0joZZS3SC",
+        "1MNHciIPP7_m9jVzAgL_jM8St5qe6S0Qr",
+        "1OckkRIuM7v7Le5IMo52RFVOIcLK40SZW",
+        "1_wbGid0B1feLkMoMcAZi9nr3JCjWQyNn",
+        "1bJYKFrBicHmyyTbjSlY59O3DZLYlG7Hl",
+        "1cq8LAjRuMslvULq31_0pgzEcfvjQ0LbN",
+        "1syPZxNt14fTa8VPpVreWH4sF3uuO6vWa",
+        "1upmJXLIxihj0zcAf4ZaAlaBBBqNptRl8",
+        "120RCKOORXHGPWIzE2PjilNwHbjsbAR-e",
+        "1B2i61Pap6HvuG2YvT9TTw9M3aoj5iFCK",
+        "1MdL4SKwTDGfyS6sPcdec2bx4e_A88wb1",
+        "1eFfj8fKVyRryqk9Bg8qjOvbuSQa8YPDM",
+        "1kK5RnAA5eciRiMTS9RRvj_u9Jn66bnF2",
+        "1oMlYKcN8eyMCNXa57EuTei5LLNngU_L2",
+        "1ritYTZLeBYdO0FYDuxC5ohou67QpES6s",
+        "1vA1nwXeqeA5LkzO_S0lsAf1dJMvGicnI",
+        "1wzAn9tnvxSYDVi3mG6TjddlZ8lYsqouf",
+        "1yz_FaBEciI9wx9ZzqFYwCQqyb0prTLLG",
+        "11OGLWN2XNBsLlgC8E56Jc9nkBRzScjYj",
+        "16HEzlFbn0ECM-4tpvWMA-ttBp2ACmUaS",
+        "17IRnUyd8vqcbDwWTbXfl5rqIs-hDjPe6",
+        "1HbdLe_xTY0lgUi9twa8StWo4N_5ckHjR",
+        "1J2wK9Jab-87zE5TUIfye7qCjQ2yv5n_s",
+        "1Vcd2lzfUBXau5m5OSFHxbUzSFfeeX2wW",
+        "1jvLgM2Hb_qAXcGBeMExq64F44rABUMuf",
+        "1mvT8DwyukNiXY36-RpSTKQAxihCsxwMg",
+        "1w9drH-5Bitll2kcXWradk48CQpBJ4WvI",
+        "1yIGkwtYAFQ8sX3g09xo9PogHTdTwOnEc",
+        "1IaVuYu4r4b6k-vUe3GlNZ6SV10EqsWZ1",
+        "1P_zJVeXKuJOUszCjFb7268ZDs8TN_oUZ",
+        "1VH8U9sVHGDQEh3R0uupeEoWO1JtaRGmq",
+        "1WaZ7tr6NUbfuxlpIaGPsHNFHiLsOib2Z",
+        "1XGXMmYVe_r5vI026x_tSUJMsQDvGuGkU",
+        "1_vzOn4p3ygcjZZn3C_NkiU8TTEyLjsHn",
+        "1arj07l2QtisWL6BAQSejch7OXG65So2t",
+        "1kTOtSUtDDCmdDuIxpCs_5FdMqXp_9q-Q",
+        "1pzc1ec8_1ukRAQOsT44YhXZRxbnO2Wx8",
+        "1qQsDq_oyoFADlaDLHv9KqfOltke9cXNN",
+        "18eK6P3DRJIpGt9dyHAgS1CIojRLmeX4z",
+        "1HcIKBb7vt7jZNY66OKVwNvw_JRghdM9A",
+        "1IEt-Mx5xmfw_NZVlau2DY_ZBd-lcFvk7",
+        "1LDrTpG5i5CvUUUPVs5CcHXJgrvJOIpDE",
+        "1NWksjGCuSU7sn50JVNGAu1Pd-yUYp1X7",
+        "1PeqA8momL9dgjDysvpe5j9VV4dFaDdKS",
+        "1fcgzbH10xPyYBRaqYsRRkJMMQkUsEU5r",
+        "1qft_jfKEAdgrp9FsmOQlVU0r8yqfvwX4",
+        "1rtzfcSu37L1hbt6EidnFiSZx4f7DrELn",
+        "1s5IOVMQXXlp1u0FCsk9-XDC6kxcfKVqV",
+        "1G5wnw13ofuCP1YckZlLduxUM6Ugb1o9e",
+        "1IuS0AA4NHlh8scVax7MvSoflZ_dPRDFa",
+        "1Nq37CfPgwsHzHPNYYjuBZE0FhbhT3bns",
+        "1Os1hzAKqo7F6DG4Fv8CyqZqrl9BdyG3h",
+        "1TCKCr9FBvHJ1yAlUJoVyXrVwNSA3MCfp",
+        "1aJRs0vLB-WM4wD3zi-a2S0LXDAeZ8IZh",
+        "1dNb1O2I6WlAYdv4zJq_Lh_hg2OzxW_lt",
+        "1rIASwSW53Kk5Tvt0uRHDE4YFzeBLgf59",
+        "1tD3lCbETAbvl7UcusY8cmrpYOFL62yjY",
+        "1xtONP41Fg0etT0I9JKWvEzEr_vRJ0Y-E",
+        "1DnrpunE_qXQBdJBghvuSzWr2NBgRjzTX",
+        "1KxxnH3AAEImeY8pVtsW_tJ9uZftY0LPv",
+        "1VmXRJtTxlWDxnjTDlJ1_zXiniULgq6m4",
+        "1WDcbCuvldekA5mc9jQBjMEfWN5ejfw1I",
+        "1inFTsFysTsI0iWQgbK48nb--6aVNXXDN",
+        "1nLn-qID0gwASij3HJM8tNxlV9z43E546",
+        "1oRx0Lo59aAMKmJyG4qs8qBL0wEFC2ZOm",
+        "1p6VsKedwjLhZySW6SePFjdand1OV43cb",
+        "1uRk3OrqwOyzHOWJrUh4Sl-KG-bvplHRz",
+        "1v-169pFRF6yZDEdcPQ8dB9P9WiJHiPWf",
+        "1BWaLKf8MPFbJ6uziLqTQ_andNP6yJk32",
+        "1BbAtOiIlcIY7Wh-Zp0pmdypck5Rts66j",
+        "1E56t2oNbp771EToZgxX3qpwtauePTJHY",
+        "1FS5LxxWIuWv45ECWHVY_p7frR1j4S-Es",
+        "1dVp9EjXeTdhQCKIXtSGKyeOt3el-e9rf",
+        "1fQpP70-ZEOTvzt4ZZ69OSqhg15n74p9f",
+        "1jY4FGnPxzmcI9QtdfZPqQYYZzNJO4TwS",
+        "13vAzLuz2OZwyiZ4P95p2VEpmWr5gG8CJ",
+        "1AjsFC-7QpLy4saMvefNIZbnHRC_58rMk",
+        "1GnXCtlmvILYuWbUSNsKlEf88mps63PaK"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -31645,6 +31857,1021 @@
       "id": "14b3lSHIr4TLxqNjelA12NiV_PsbnfLtw",
       "name": "מירי פורסט - ראיון גדול עם איש קטן - ניתאי יונה.mp3",
       "createdTime": "2025-10-23T17:27:31.490Z"
+    },
+    "14doDmM7Vw_KmDiNX_X516eNaW32OEzDK": {
+      "id": "14doDmM7Vw_KmDiNX_X516eNaW32OEzDK",
+      "name": "עותק של Loop Engineering  תמיר דרשר [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:35.906Z"
+    },
+    "1QaEAeavuYiLt4f5bZn6Y8i3JqYJw9xFP": {
+      "id": "1QaEAeavuYiLt4f5bZn6Y8i3JqYJw9xFP",
+      "name": "עותק של פרק ספיישל ג'וניורים, תעסוקה ואפוקליפסות ה-AI [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:35.906Z"
+    },
+    "1_r2UGmX4oYTJq9C17_p7W3OONBM65hnO": {
+      "id": "1_r2UGmX4oYTJq9C17_p7W3OONBM65hnO",
+      "name": "עותק של צבא של Assistants - הסיפור של NanoClawֿֿ  גבריאל כהן [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:35.906Z"
+    },
+    "1-S_4sSQfbm_VGT_IvJ8e6UijX4rjwS4a": {
+      "id": "1-S_4sSQfbm_VGT_IvJ8e6UijX4rjwS4a",
+      "name": "עותק של האם המתמטיקה נפלה לידי ה-Ai   דר מייק ארליכסון [עושים תוכנה[.mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "12V57cfNLsiAr1W2lFgBYxdNfIYOI0aSt": {
+      "id": "12V57cfNLsiAr1W2lFgBYxdNfIYOI0aSt",
+      "name": "עותק של בינה מלאכותית בפרודקשן מציאות מול דמיון  [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "1FlrRk9bLcvvFAsEO_hq8smLVApHKrF8D": {
+      "id": "1FlrRk9bLcvvFAsEO_hq8smLVApHKrF8D",
+      "name": "עותק של כשאייג׳נטים נשברים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "1Om0Rr8QAO-e0AHU9L8hddUzE4KQTR3YT": {
+      "id": "1Om0Rr8QAO-e0AHU9L8hddUzE4KQTR3YT",
+      "name": "עותק של לוקאלי בדפדפן  גיל פינק [עושים תוכנה] AI.mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "1WR3o4YHbA7xkbJnxPsz_ZIWAK2hJQ1kT": {
+      "id": "1WR3o4YHbA7xkbJnxPsz_ZIWAK2hJQ1kT",
+      "name": "עותק של [עושים תוכנה] AI, פיטורים וקריירה בעולם משתנה.mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "1YDcaSel17_tl6bV5cHQCV1kR1i_1Jzm_": {
+      "id": "1YDcaSel17_tl6bV5cHQCV1kR1i_1Jzm_",
+      "name": "עותק של הגיע הזמן ל־Skill [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "1iTQzeanbyP9ZQGwVmir3cyBnxD0unzod": {
+      "id": "1iTQzeanbyP9ZQGwVmir3cyBnxD0unzod",
+      "name": "עותק של הAI לא טועה אתם פשוט משתמשים בו לא נכון [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "1mkI7wQ6tAyV3OJk_ykVRi6eRPbIPsPh3": {
+      "id": "1mkI7wQ6tAyV3OJk_ykVRi6eRPbIPsPh3",
+      "name": "עותק של Second Brain ו- LLM wiki  דנה ממן  [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "1rqYLdwhCOwZMH-xBMovidjpjyE2l0tl_": {
+      "id": "1rqYLdwhCOwZMH-xBMovidjpjyE2l0tl_",
+      "name": "עותק של איך באמת מריצים LLM בסקייל עצום [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "1xZssqVAWzLKylXUNmY0KRKx2lpV_-1RH": {
+      "id": "1xZssqVAWzLKylXUNmY0KRKx2lpV_-1RH",
+      "name": "עותק של האם זה מותו של ה-UI   מור חננוביץ׳ [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:26.478Z"
+    },
+    "10sKuDBN0A5g0uMw4qbZE9pm3vc7yhTCW": {
+      "id": "10sKuDBN0A5g0uMw4qbZE9pm3vc7yhTCW",
+      "name": "עותק של [עושים תוכנה] מתחת למכסה מנוע של AI.mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "1387gTffhsClpyYkMDTg0Axfn1XRGhU2j": {
+      "id": "1387gTffhsClpyYkMDTg0Axfn1XRGhU2j",
+      "name": "עותק של React2Shell [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "14kRrLgk5t5oPwIYqPTwlX9L1etMMz5H8": {
+      "id": "14kRrLgk5t5oPwIYqPTwlX9L1etMMz5H8",
+      "name": "עותק של קלוד קוד [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "16-AwcYB-McCrBdYdG4XfepLw_8qkxeLK": {
+      "id": "16-AwcYB-McCrBdYdG4XfepLw_8qkxeLK",
+      "name": "עותק של קרסר - המדריך השלם [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "1D2RRRxOx5pVa2dPA0J6N-ELzVcDx7-Y1": {
+      "id": "1D2RRRxOx5pVa2dPA0J6N-ELzVcDx7-Y1",
+      "name": "עותק של Manager README [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "1FocFqHjC_A4aHp5TkrM-QfNaA_x7uklJ": {
+      "id": "1FocFqHjC_A4aHp5TkrM-QfNaA_x7uklJ",
+      "name": "עותק של בינה מלאכותית 2026. מה מצפה לנו [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "1Mv6DsKs_9rkwZM1i_LXZYelVqwAU4lQB": {
+      "id": "1Mv6DsKs_9rkwZM1i_LXZYelVqwAU4lQB",
+      "name": "עותק של איך הקומפיילר הפך לאויב שלנו [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "1TvhJL1GEJSKyg7Ps2ntRXLVMSr01PfWG": {
+      "id": "1TvhJL1GEJSKyg7Ps2ntRXLVMSr01PfWG",
+      "name": "עותק של סודות ההצפנה העתיקים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "1XeAs_1vAhvstTm0qh3PsYFWcR7EOXy3N": {
+      "id": "1XeAs_1vAhvstTm0qh3PsYFWcR7EOXy3N",
+      "name": "עותק של Gong מטמיעים AI למפתחים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "1iyD-Nt2q0n7cYdIgnoakikJ310jXMEg0": {
+      "id": "1iyD-Nt2q0n7cYdIgnoakikJ310jXMEg0",
+      "name": "עותק של מלכודת המולטי קלאוד [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:20.868Z"
+    },
+    "1-0EYgaSjfLJ78D8Qnburm43-IcXrmQHE": {
+      "id": "1-0EYgaSjfLJ78D8Qnburm43-IcXrmQHE",
+      "name": "עותק של המהפכה שמשנה את עולם הפיתוח [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "11DP176B7qkDBYtxJqD5Uw4ZnN5mz_s5-": {
+      "id": "11DP176B7qkDBYtxJqD5Uw4ZnN5mz_s5-",
+      "name": "עותק של קוד אדום בהייטק [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "12UMss3K3JauK_czittD2_e2nnuhwNVHY": {
+      "id": "12UMss3K3JauK_czittD2_e2nnuhwNVHY",
+      "name": "עותק של איך מפתח קלאסי הופך לקוונטי [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "13ODnpECMkko53CY6HSCmSTBOLdUr52up": {
+      "id": "13ODnpECMkko53CY6HSCmSTBOLdUr52up",
+      "name": "עותק של מאחורי הקלעים של הבורד [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "17jFez9KvPmfFZ7strstdAlvs_D4UIr5B": {
+      "id": "17jFez9KvPmfFZ7strstdAlvs_D4UIr5B",
+      "name": "עותק של שלושה לילות ששינו את האינטרנט [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "1CB1N7sNRQONcnYvobBDp1rsGcaZOVYdB": {
+      "id": "1CB1N7sNRQONcnYvobBDp1rsGcaZOVYdB",
+      "name": "עותק של לבחור Frontend Framework ב2025 [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "1JJsLmN0hEaN4Saj0nxUMKGXnkFOahgi8": {
+      "id": "1JJsLmN0hEaN4Saj0nxUMKGXnkFOahgi8",
+      "name": "עותק של שוד הקריפטו הגדול בהיסטוריה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "1SgHijwuxwhE09_hwfbmMtNqi_cPzR4XJ": {
+      "id": "1SgHijwuxwhE09_hwfbmMtNqi_cPzR4XJ",
+      "name": "עותק של לבנות ביום, ליצור בלילה הקריירה החדשה של עולם הטק [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "1jCTg_tqAuaYlFry6g1kKaXqvmpUEj9gD": {
+      "id": "1jCTg_tqAuaYlFry6g1kKaXqvmpUEj9gD",
+      "name": "עותק של להציל צוות פיתוח שבור [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "1xsRUpIFjOyZYlrZ-cgXrCoW6xKfymMWN": {
+      "id": "1xsRUpIFjOyZYlrZ-cgXrCoW6xKfymMWN",
+      "name": "עותק של סוף לצילום בוידאו יצירה באמצעות AI [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:14.422Z"
+    },
+    "18DgVQ_sYq4dgKLcYwtg_s6Hxwle4Ftkd": {
+      "id": "18DgVQ_sYq4dgKLcYwtg_s6Hxwle4Ftkd",
+      "name": "עותק של מג׳וניור עד דיירקטור- סולם ההתקדמות בעולם הפיתוח [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "1IjJl_hZ1we1ae1z29h-5s27ePE-om4xd": {
+      "id": "1IjJl_hZ1we1ae1z29h-5s27ePE-om4xd",
+      "name": "עותק של המכונה שיודעת למכור [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "1KPTeaCpVcScqLIcT9_bPRNB7CdoiGSG3": {
+      "id": "1KPTeaCpVcScqLIcT9_bPRNB7CdoiGSG3",
+      "name": "עותק של מה הופך תשתית למנוע [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "1W22RsJ4NcSxyvgZgt5leqtdpOThTxomT": {
+      "id": "1W22RsJ4NcSxyvgZgt5leqtdpOThTxomT",
+      "name": "עותק של בר-זיק מדבר עם עציצים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "1X3QYrMqmRSYWVnYgbMyENwKu6xWbaMUm": {
+      "id": "1X3QYrMqmRSYWVnYgbMyENwKu6xWbaMUm",
+      "name": "עותק של מאב טיפוס למוצר האתגר הסמוי של אפליקציות בינה מלאכותית [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "1YaxcwJRG16qH3nNF_oP4u7SjJXbGLguU": {
+      "id": "1YaxcwJRG16qH3nNF_oP4u7SjJXbGLguU",
+      "name": "עותק של מחילות ארנב בפתח תקווה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "1anpsNxVDMQfQH8qTgQvOOndqod-eTmYz": {
+      "id": "1anpsNxVDMQfQH8qTgQvOOndqod-eTmYz",
+      "name": "עותק של להפסיק לכתוב קוד מאפס [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "1fQ-0x7Ycyehzwv9yqksttNmI3Ut_ucBx": {
+      "id": "1fQ-0x7Ycyehzwv9yqksttNmI3Ut_ucBx",
+      "name": "עותק של כיפת הברזל של מודלי השפה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "1tTt9Jskk2sPD_LFaVq4M69i7VI0YHeuT": {
+      "id": "1tTt9Jskk2sPD_LFaVq4M69i7VI0YHeuT",
+      "name": "עותק של מפתחי indie - העתיד של עולם היזמות [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "1vo_sF1F-7vRF9Xjcqn2Nz5VlxhiL3RC0": {
+      "id": "1vo_sF1F-7vRF9Xjcqn2Nz5VlxhiL3RC0",
+      "name": "עותק של עצור, נשום, המשך התמודדות עם משברים בהייטק [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:08.684Z"
+    },
+    "18yTU8lstHAPwnPujmNBkWPm9Sm9hp81f": {
+      "id": "18yTU8lstHAPwnPujmNBkWPm9Sm9hp81f",
+      "name": "עותק של האם Go היא השפה המושלמת לעידן ה-AI [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1Cp0_jyDyc91Ix9N4N3pumcpi3ZWcXy6x": {
+      "id": "1Cp0_jyDyc91Ix9N4N3pumcpi3ZWcXy6x",
+      "name": "עותק של לקודד את הרגש [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1IIEsth-60RaHLj2iRarWJgwPNK_taj_F": {
+      "id": "1IIEsth-60RaHLj2iRarWJgwPNK_taj_F",
+      "name": "עותק של מכונות דוברות עברית [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1WnQuSculFVPRgQ5N9oV0zE48ATmxjAVU": {
+      "id": "1WnQuSculFVPRgQ5N9oV0zE48ATmxjAVU",
+      "name": "עותק של בוים על-ידי מכונה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1a-oawvphb6RUoBtIuVziAf1HMTMQawCd": {
+      "id": "1a-oawvphb6RUoBtIuVziAf1HMTMQawCd",
+      "name": "עותק של קוד ריוויו החוקים הלא כתובים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1ghhUZCMVam0NVtlfgti3-rhAHifiP77M": {
+      "id": "1ghhUZCMVam0NVtlfgti3-rhAHifiP77M",
+      "name": "עותק של הסודות והטקסים של גילדת מפתחים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1memaakY_VBZrtUiEiKwYDC0tsM7Ra3l1": {
+      "id": "1memaakY_VBZrtUiEiKwYDC0tsM7Ra3l1",
+      "name": "עותק של למצוא נפט עם מודלי שפה גדולים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1q_brriPUfcKlDD2NiWsgIagxHs1b4BJg": {
+      "id": "1q_brriPUfcKlDD2NiWsgIagxHs1b4BJg",
+      "name": "עותק של גוד דאמיט, למה לא גיביתי [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1xquMQLZ93FlL5QSZqSE36zOSvNI9jT2b": {
+      "id": "1xquMQLZ93FlL5QSZqSE36zOSvNI9jT2b",
+      "name": "עותק של פסגת הפחד איך לקדם את ה-AI בתוך הארגון [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1yoCvk9qKRUh9OZI5nYP1zTR4gBB_rjP8": {
+      "id": "1yoCvk9qKRUh9OZI5nYP1zTR4gBB_rjP8",
+      "name": "עותק של האם שפה הודית עתיקה ניבאה את הבינה המלאכותית [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:59:02.320Z"
+    },
+    "1Gr09eUBBsK3eMrsPaNflBWx-FJjeu90S": {
+      "id": "1Gr09eUBBsK3eMrsPaNflBWx-FJjeu90S",
+      "name": "עותק של פרק מיוחד כך הקמנו את גיטהאב [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1HJAuii2ojGVTEzHWHawirMkQ50Ttkxr4": {
+      "id": "1HJAuii2ojGVTEzHWHawirMkQ50Ttkxr4",
+      "name": "עותק של מה האמריקאים רוצים מאיתנו [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1JXMAz-sUQ_sT7bGENNMk4MQbTtp34WMf": {
+      "id": "1JXMAz-sUQ_sT7bGENNMk4MQbTtp34WMf",
+      "name": "עותק של שפות התכנות המוזרות ביותר בעולם [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1SSS_BX7XbTBJ2JcicdXjnLeasIS4C1Gb": {
+      "id": "1SSS_BX7XbTBJ2JcicdXjnLeasIS4C1Gb",
+      "name": "עותק של איך הופכים מוצר פנימי לכוח-על [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1StYD-gnignix5leyTBW5YfMEkAKN5Bco": {
+      "id": "1StYD-gnignix5leyTBW5YfMEkAKN5Bco",
+      "name": "עותק של האם ניתן למדל את הנפש [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1Z8tXxdTyiT0hK_mv2V3XwokWQMCP73eG": {
+      "id": "1Z8tXxdTyiT0hK_mv2V3XwokWQMCP73eG",
+      "name": "עותק של יצאנו לחפש מנועים - חלק שני [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1bcSOhQ7CFglcoV6AUUlNaewrTxKeDcYF": {
+      "id": "1bcSOhQ7CFglcoV6AUUlNaewrTxKeDcYF",
+      "name": "עותק של הצצה למוחו של ארכיטקט [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1ld7hvLGaM-m8OK-CdVfx6F0y8-CaoES1": {
+      "id": "1ld7hvLGaM-m8OK-CdVfx6F0y8-CaoES1",
+      "name": "עותק של ספגטי ברוטב קובול [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1wGU8LxAmSBFO3cr642BlTWBovcm_P41d": {
+      "id": "1wGU8LxAmSBFO3cr642BlTWBovcm_P41d",
+      "name": "עותק של העתיד שאחרי הסערה ב-OpenAI [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1zcON648UmYLxAGwjBTO23cvNNv_ttoK-": {
+      "id": "1zcON648UmYLxAGwjBTO23cvNNv_ttoK-",
+      "name": "עותק של הכי נגיש בעולם [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:56.203Z"
+    },
+    "1C9BLl9dhTJZbzTGHvuVRrIXPVVwg5vDj": {
+      "id": "1C9BLl9dhTJZbzTGHvuVRrIXPVVwg5vDj",
+      "name": "עותק של מאיפה נכנסים אל הקוד הפתוח [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "1O8myuoPITKtBczQItQFbbD6vED7TNL1E": {
+      "id": "1O8myuoPITKtBczQItQFbbD6vED7TNL1E",
+      "name": "עותק של כסף מה לא תעשו בשבילו  [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "1PLj0xosb1VnfDIUmt0H8laIrU9ZSiwQp": {
+      "id": "1PLj0xosb1VnfDIUmt0H8laIrU9ZSiwQp",
+      "name": "עותק של לפתח עם צ׳ט ג׳יפיטי חלק ראשון [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "1Q4o3RY96q8sijE_HkcL4Y9LFqHX14L8M": {
+      "id": "1Q4o3RY96q8sijE_HkcL4Y9LFqHX14L8M",
+      "name": "עותק של עשרת הדיברות של התכנות ההישרדותי [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "1VGQP6lsj-ruAOCe9zY_94cvKwq8_5K3H": {
+      "id": "1VGQP6lsj-ruAOCe9zY_94cvKwq8_5K3H",
+      "name": "עותק של להתגונן מן העתיד סכנת הפיצוח הקוונטי [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "1aKQZ3AU69ZGYb9DVmguEdNV9zgbAiZwx": {
+      "id": "1aKQZ3AU69ZGYb9DVmguEdNV9zgbAiZwx",
+      "name": "עותק של הספורט החדש הורדת עלויות ענן [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "1amuiYkzIFXYyRe_SpMx2osv5DuYDGvHX": {
+      "id": "1amuiYkzIFXYyRe_SpMx2osv5DuYDGvHX",
+      "name": "עותק של יצאנו לחפש מנועים - חלק ראשון [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "1fN3-7JnErwVKxQm8GaNX4GIN63gZUvt0": {
+      "id": "1fN3-7JnErwVKxQm8GaNX4GIN63gZUvt0",
+      "name": "עותק של הובלה ללא סמכות איך להיות IC [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "1lMCgenjKH-O6hwwzQ03N8lIXdN9Vzh1A": {
+      "id": "1lMCgenjKH-O6hwwzQ03N8lIXdN9Vzh1A",
+      "name": "עותק של לפתח עם צ'ט ג'יפיטי חלק שני [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "1wGDuIcTgtHZGw6pM5jdlVQBTPWliFNPd": {
+      "id": "1wGDuIcTgtHZGw6pM5jdlVQBTPWliFNPd",
+      "name": "עותק של הרוח באלגוריתם גוף, נפש ומכונה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:49.750Z"
+    },
+    "12wbK7LE_hsRog45eDHeNTmygLU37WVCq": {
+      "id": "12wbK7LE_hsRog45eDHeNTmygLU37WVCq",
+      "name": "עותק של לשבור את המטריקס האקינג כתפיסת עולם [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "18f7fOlyXrIzRz8ehFFAcuVpv4EvchwP5": {
+      "id": "18f7fOlyXrIzRz8ehFFAcuVpv4EvchwP5",
+      "name": "עותק של מה בעצם עשינו על כוחה של פגישת הרטרו [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "19Db5N_cUp93iHt9GQsW6XhEqNtoPJSnD": {
+      "id": "19Db5N_cUp93iHt9GQsW6XhEqNtoPJSnD",
+      "name": "עותק של אופטימיזציה לראיון עבודה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "1EZPP7MimfP-SZdlBOoOx1I3n2DbcDzAF": {
+      "id": "1EZPP7MimfP-SZdlBOoOx1I3n2DbcDzAF",
+      "name": "עותק של לעבור טיורינג האם תוכנות מסוגלות לחשוב [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "1T-y2iZr8U47VB12_glO4bq-4qIo2d9fi": {
+      "id": "1T-y2iZr8U47VB12_glO4bq-4qIo2d9fi",
+      "name": "עותק של שפה על-אנושית ים פלג מדבר עם מכונות [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "1ak1tRpTApvY2VbaO7vJeKAVJW5GDa7yg": {
+      "id": "1ak1tRpTApvY2VbaO7vJeKAVJW5GDa7yg",
+      "name": "עותק של חלום מלאכותי השגרירה של OpenAI [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "1hfhc5sNOjuiG-Np_Hpr7D73Zr2yuj5xK": {
+      "id": "1hfhc5sNOjuiG-Np_Hpr7D73Zr2yuj5xK",
+      "name": "עותק של חיים בסימולציה פיתוח תוכנה למעבדים עתידיים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "1jFqpHkcqyMvxNO0AWmPkvaXuQZptGMa6": {
+      "id": "1jFqpHkcqyMvxNO0AWmPkvaXuQZptGMa6",
+      "name": "עותק של תכנות להמונים איך להרוויח מקורסים דיגיטליים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "1oCnH6wjdAi63h0SqVx14hTSacZCtSSYM": {
+      "id": "1oCnH6wjdAi63h0SqVx14hTSacZCtSSYM",
+      "name": "עותק של לשחות עם הזרם עיבוד בזמן אמת [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "1qdLnB8nyc9S_7P7i0uU5uZ7Av0ZhTpfn": {
+      "id": "1qdLnB8nyc9S_7P7i0uU5uZ7Av0ZhTpfn",
+      "name": "עותק של מה הלו״ז פיתוח ועמידה בזמנים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:43.799Z"
+    },
+    "11JfGB2Em7n8JHen7OKcMT_VKfaIk-Avy": {
+      "id": "11JfGB2Em7n8JHen7OKcMT_VKfaIk-Avy",
+      "name": "עותק של סמוראי קוד ללמוד לבד ולהתקבל בלי ניסיון [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "17wB-bAxTilHAcU8jMltKtFAjP6ig7tJI": {
+      "id": "17wB-bAxTilHAcU8jMltKtFAjP6ig7tJI",
+      "name": "עותק של אינדיאנה ג׳ונס והלולאה האינסופית [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "18VHeIZJtOyKhHqhLH5lE6u_n12tEVgEi": {
+      "id": "18VHeIZJtOyKhHqhLH5lE6u_n12tEVgEi",
+      "name": "עותק של אחד בשביל כולם גישה עדכנית ל-API [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "1D7Nhdl1nR2-dlKvuzVQSBcNmJpxJVb5S": {
+      "id": "1D7Nhdl1nR2-dlKvuzVQSBcNmJpxJVb5S",
+      "name": "עותק של לתמחר את החופש החיים כפרילנסר [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "1Df9wux7GBjD4cwCbfnLZFpvufO3hkcc3": {
+      "id": "1Df9wux7GBjD4cwCbfnLZFpvufO3hkcc3",
+      "name": "עותק של פיתוח קשוח איך בונים מערכת שלא נופלת [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "1DwwBKsUsSnyiGLFGnSuGOuQm_ROp4Utl": {
+      "id": "1DwwBKsUsSnyiGLFGnSuGOuQm_ROp4Utl",
+      "name": "עותק של מהפכה בפיתוח DevOps Culture [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "1FLnyWDyaaiN-adXyhXWmkq28h_7ZJpvU": {
+      "id": "1FLnyWDyaaiN-adXyhXWmkq28h_7ZJpvU",
+      "name": "עותק של פחמן משודרג שפת התכנות החדשה של גוגל [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "1_xd_FKLi_CFEXmDwLRn1kwqt9J18-Yi0": {
+      "id": "1_xd_FKLi_CFEXmDwLRn1kwqt9J18-Yi0",
+      "name": "עותק של ברגל ימין הכל על אונבורדינג [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "1eMCJUnaX1Puae3cbQgEHyUBlS_3Spsms": {
+      "id": "1eMCJUnaX1Puae3cbQgEHyUBlS_3Spsms",
+      "name": "עותק של בינה אסתטית פלישת מסנתזי התמונות [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "1wvsTzU4BAz9WPtH2GVF8dpaQCa5Q4Nf6": {
+      "id": "1wvsTzU4BAz9WPtH2GVF8dpaQCa5Q4Nf6",
+      "name": "עותק של להחליף סיגנל איך בר-זיק שורד מיתון [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:37.935Z"
+    },
+    "1-kyyYDzHSaKz5grHsqemXkqPy6VL8Tnf": {
+      "id": "1-kyyYDzHSaKz5grHsqemXkqPy6VL8Tnf",
+      "name": "עותק של נגישות בתוכנה רחוק ממה שדמיינתם [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "16y0odJkql06_64jE2-0_rtwNrtI30Qh-": {
+      "id": "16y0odJkql06_64jE2-0_rtwNrtI30Qh-",
+      "name": "עותק של עננים במבצע איך חוסכים על מכונה וירטואלית [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "1BtyWqjYT3p-TA7PViDMbqrNyH3fA24Kx": {
+      "id": "1BtyWqjYT3p-TA7PViDMbqrNyH3fA24Kx",
+      "name": "עותק של הלוחש לקוונטים תכנות באי-ודאות [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "1L3op6EfRvrvDyCcwrJFM2n3DFNfTC7ir": {
+      "id": "1L3op6EfRvrvDyCcwrJFM2n3DFNfTC7ir",
+      "name": "עותק של בין פיתוח למוצר סודות מזירת הקרב [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "1P-bGLQpWq9mM72ohlOadNFamt0wiSZw0": {
+      "id": "1P-bGLQpWq9mM72ohlOadNFamt0wiSZw0",
+      "name": "עותק של ועכשיו עם רגש צלילה לשפה חדשה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "1QyQ6q9Q3M0Ewy-KgTT8wcxKxRfbBxUwz": {
+      "id": "1QyQ6q9Q3M0Ewy-KgTT8wcxKxRfbBxUwz",
+      "name": "עותק של חוויית מפתחים אופטימיזציה של הנאה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "1eJxfpJTJMoxUO9rmjow38A_d9TVjzvVb": {
+      "id": "1eJxfpJTJMoxUO9rmjow38A_d9TVjzvVb",
+      "name": "עותק של קומנדו דאטה איסוף מידע בעידן של פרטיות [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "16W52dG6MxzK748P_fpUU3GeSJ8L4Y3PZ": {
+      "id": "16W52dG6MxzK748P_fpUU3GeSJ8L4Y3PZ",
+      "name": "עותק של מחוץ לקוד מה באמת הופך מפתחים למעולים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "1QpQ43xpTIJQEG1-1ad-DB0vdpLhdLIYp": {
+      "id": "1QpQ43xpTIJQEG1-1ad-DB0vdpLhdLIYp",
+      "name": "עותק של פשוט זה בטוח יריב בש נגד למידת מכונה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "1fWWG1UrOG-TGpPI87DlANgrh7FFKjcYX": {
+      "id": "1fWWG1UrOG-TGpPI87DlANgrh7FFKjcYX",
+      "name": "עותק של ספרייה בהכנס היתרון הצבאי של קוד פתוח [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:31.669Z"
+    },
+    "1-tlX5UM_cm-C690r4S9qrWK8HOvYlPkV": {
+      "id": "1-tlX5UM_cm-C690r4S9qrWK8HOvYlPkV",
+      "name": "עותק של אם לפיקאסו היה כרטיס מסך [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "15zQlOzpD0PSnXkgHRgvva0peIBFwkY9I": {
+      "id": "15zQlOzpD0PSnXkgHRgvva0peIBFwkY9I",
+      "name": "עותק של אש ותמרות עשן בפרודקשן [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "16vX8rV_2BKxPuAQF4efqcqw6rDAddu5z": {
+      "id": "16vX8rV_2BKxPuAQF4efqcqw6rDAddu5z",
+      "name": "עותק של כשDevops וML נפגשים - Above the Google Cloud [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "1Amp9KQA46dwH1Zbdn04z1ODwoMkvMmoX": {
+      "id": "1Amp9KQA46dwH1Zbdn04z1ODwoMkvMmoX",
+      "name": "עותק של פרק שמומלץ לשמוע [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "1B4yFKwvYCcdOYlgweZl-f1XRmYazgExi": {
+      "id": "1B4yFKwvYCcdOYlgweZl-f1XRmYazgExi",
+      "name": "עותק של מחברים את הפאזל עם CDP [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "1HydVsC4GpCq9jtnevamAkUq9XPxiyghg": {
+      "id": "1HydVsC4GpCq9jtnevamAkUq9XPxiyghg",
+      "name": "עותק של המפתח האנליסט [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "1Q6hqu7AORpL-0hPExZKLjmmZ8YIkw54q": {
+      "id": "1Q6hqu7AORpL-0hPExZKLjmmZ8YIkw54q",
+      "name": "עותק של מכונת המשאלות הקטנה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "1wEd1jhJoHReqvbyJ2KOM6pdHchs1eLy9": {
+      "id": "1wEd1jhJoHReqvbyJ2KOM6pdHchs1eLy9",
+      "name": "עותק של מה-Data Center לענן - Above the Google Cloud [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "1xfUEMobmPY9NhQvumakfZ46z7Pdj1k4D": {
+      "id": "1xfUEMobmPY9NhQvumakfZ46z7Pdj1k4D",
+      "name": "עותק של לסגור את החוב מפרקים את החוב הטכני [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "1zIV6Hp02T4Z15banHY4fZNjHe_CUd0q_": {
+      "id": "1zIV6Hp02T4Z15banHY4fZNjHe_CUd0q_",
+      "name": "עותק של ענן לא גדל על העצים - Above the Google Cloud [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:24.605Z"
+    },
+    "192IczegY-OKM4be14Omu-dfVKjInTHnQ": {
+      "id": "192IczegY-OKM4be14Omu-dfVKjInTHnQ",
+      "name": "עותק של סיפור אהבה בין קוברנטיס וענן - Above the Google Cloud [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "1BevFxSI7rHsoTx3fUX76YsZXWk8bXWlX": {
+      "id": "1BevFxSI7rHsoTx3fUX76YsZXWk8bXWlX",
+      "name": "עותק של חברי הקהילה משתפים בטעויות שאלות מהמחסנית [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "1DEXZAjxnZDaN3FrRU5WVpgvSZAz8qKnQ": {
+      "id": "1DEXZAjxnZDaN3FrRU5WVpgvSZAz8qKnQ",
+      "name": "עותק של הפרקטיקות ההנדסיות של Data Science [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "1DGBdnrIakkS0tkRnQENnoiOTIiSfdD1R": {
+      "id": "1DGBdnrIakkS0tkRnQENnoiOTIiSfdD1R",
+      "name": "עותק של Game Changer - מנועי משחקים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "1SEJKcUotlaVW6wxpbm7Jbz1j3xhjwGIO": {
+      "id": "1SEJKcUotlaVW6wxpbm7Jbz1j3xhjwGIO",
+      "name": "עותק של [עושים תוכנה] יחסי אהבה-שנאה ב.net.mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "1WQfosyOvADaYI4vYugyVMLM_tCuYCAQK": {
+      "id": "1WQfosyOvADaYI4vYugyVMLM_tCuYCAQK",
+      "name": "עותק של סטייט מנג׳מנט ושאר ירקות [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "1daaakUppyYIZxdFOqW0eIIOn21EmINIo": {
+      "id": "1daaakUppyYIZxdFOqW0eIIOn21EmINIo",
+      "name": "עותק של העקרונות ליצירת שפת תכנות חדשה [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "1dgSADrM55IiICisd7r7KIM6A6SZAscNz": {
+      "id": "1dgSADrM55IiICisd7r7KIM6A6SZAscNz",
+      "name": "עותק של שפות תוכנה - סמול טוק, מונופול והעתיד [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "1evjfpFF5IE4Ey6Uogp0qnfqdNzY83aCM": {
+      "id": "1evjfpFF5IE4Ey6Uogp0qnfqdNzY83aCM",
+      "name": "עותק של זה כבר לא עובד ככה - על MLOps [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "1upZ14hXCzBuihlr8iP1vXDkIBuAh0j-P": {
+      "id": "1upZ14hXCzBuihlr8iP1vXDkIBuAh0j-P",
+      "name": "עותק של [עושים תוכנה] הקאמבק של .net.mp3",
+      "createdTime": "2026-11-03T09:58:18.345Z"
+    },
+    "15AFpHQblRRU-HG1I3uww_dhCuuGZwbCR": {
+      "id": "15AFpHQblRRU-HG1I3uww_dhCuuGZwbCR",
+      "name": "עותק של [עושים תוכנה] לנטר כמו מקצוען.mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "1F40so3KBaAMcZ89M2UDDp80uuJGNlv8h": {
+      "id": "1F40so3KBaAMcZ89M2UDDp80uuJGNlv8h",
+      "name": "עותק של למה טייפסקריפט נהייתה כל כך פופולרית [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "1HSSWQaqRY4YXzpiHk9PY62J0joZZS3SC": {
+      "id": "1HSSWQaqRY4YXzpiHk9PY62J0joZZS3SC",
+      "name": "עותק של [עושים תוכנה] איומים, סיכונים וסיפורים אמיתיים - cloud security.mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "1MNHciIPP7_m9jVzAgL_jM8St5qe6S0Qr": {
+      "id": "1MNHciIPP7_m9jVzAgL_jM8St5qe6S0Qr",
+      "name": "עותק של [עושים תוכנה] מסלולי קידום למפתחים - לא מה שחשבתם.mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "1OckkRIuM7v7Le5IMo52RFVOIcLK40SZW": {
+      "id": "1OckkRIuM7v7Le5IMo52RFVOIcLK40SZW",
+      "name": "עותק של [עושים תוכנה] היי ילד, תתכנת!.mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "1_wbGid0B1feLkMoMcAZi9nr3JCjWQyNn": {
+      "id": "1_wbGid0B1feLkMoMcAZi9nr3JCjWQyNn",
+      "name": "עותק של [עושים תוכנה] Game Changer - תעשיית הגיימינג.mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "1bJYKFrBicHmyyTbjSlY59O3DZLYlG7Hl": {
+      "id": "1bJYKFrBicHmyyTbjSlY59O3DZLYlG7Hl",
+      "name": "עותק של [עושים תוכנה] למה שילדים בגיל שש ירצו לתכנת.mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "1cq8LAjRuMslvULq31_0pgzEcfvjQ0LbN": {
+      "id": "1cq8LAjRuMslvULq31_0pgzEcfvjQ0LbN",
+      "name": "עותק של האם בינה מלאכותית תחליף אותנו כמפתחים [עושים תוכנה].mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "1syPZxNt14fTa8VPpVreWH4sF3uuO6vWa": {
+      "id": "1syPZxNt14fTa8VPpVreWH4sF3uuO6vWa",
+      "name": "עותק של [עושים תוכנה] למה לענן יש שם רע בעולם הsecurity.mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "1upmJXLIxihj0zcAf4ZaAlaBBBqNptRl8": {
+      "id": "1upmJXLIxihj0zcAf4ZaAlaBBBqNptRl8",
+      "name": "עותק של [עושים תוכנה] Game Changer - איך הופכים למפתח משחקים.mp3",
+      "createdTime": "2026-11-03T09:58:12.583Z"
+    },
+    "120RCKOORXHGPWIzE2PjilNwHbjsbAR-e": {
+      "id": "120RCKOORXHGPWIzE2PjilNwHbjsbAR-e",
+      "name": "עותק של [עושים תוכנה] Log. Monitor. Trace. Observe!.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "1B2i61Pap6HvuG2YvT9TTw9M3aoj5iFCK": {
+      "id": "1B2i61Pap6HvuG2YvT9TTw9M3aoj5iFCK",
+      "name": "עותק של [עושים תוכנה] המסלול הנכון לקריירה בבינה מלאכותית.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "1MdL4SKwTDGfyS6sPcdec2bx4e_A88wb1": {
+      "id": "1MdL4SKwTDGfyS6sPcdec2bx4e_A88wb1",
+      "name": "עותק של [עושים תוכנה] עמוד בתור! על ארכיטקטורת תורי הודעות.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "1eFfj8fKVyRryqk9Bg8qjOvbuSQa8YPDM": {
+      "id": "1eFfj8fKVyRryqk9Bg8qjOvbuSQa8YPDM",
+      "name": "עותק של [עושים תוכנה] תהליך ה-Design System.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "1kK5RnAA5eciRiMTS9RRvj_u9Jn66bnF2": {
+      "id": "1kK5RnAA5eciRiMTS9RRvj_u9Jn66bnF2",
+      "name": "עותק של [עושים תוכנה] מפתחים קומפוננטות באמצעות Design System.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "1oMlYKcN8eyMCNXa57EuTei5LLNngU_L2": {
+      "id": "1oMlYKcN8eyMCNXa57EuTei5LLNngU_L2",
+      "name": "עותק של [עושים תוכנה] הקשר בין גילדות מתכנתים לגלידות.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "1ritYTZLeBYdO0FYDuxC5ohou67QpES6s": {
+      "id": "1ritYTZLeBYdO0FYDuxC5ohou67QpES6s",
+      "name": "עותק של [עושים תוכנה] מפתח לארכיטקט.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "1vA1nwXeqeA5LkzO_S0lsAf1dJMvGicnI": {
+      "id": "1vA1nwXeqeA5LkzO_S0lsAf1dJMvGicnI",
+      "name": "עותק של [עושים תוכנה]  Streaming עם Kafka.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "1wzAn9tnvxSYDVi3mG6TjddlZ8lYsqouf": {
+      "id": "1wzAn9tnvxSYDVi3mG6TjddlZ8lYsqouf",
+      "name": "עותק של [עושים תוכנה] הארכיטקט.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "1yz_FaBEciI9wx9ZzqFYwCQqyb0prTLLG": {
+      "id": "1yz_FaBEciI9wx9ZzqFYwCQqyb0prTLLG",
+      "name": "עותק של [עושים תוכנה] עלייתו ונפילתו של הפלאש - רן בר זיק.mp3",
+      "createdTime": "2026-11-03T09:58:06.229Z"
+    },
+    "11OGLWN2XNBsLlgC8E56Jc9nkBRzScjYj": {
+      "id": "11OGLWN2XNBsLlgC8E56Jc9nkBRzScjYj",
+      "name": "עותק של [עושים תוכנה] איך נכנסים לעולם הData science המתכון המלא.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "16HEzlFbn0ECM-4tpvWMA-ttBp2ACmUaS": {
+      "id": "16HEzlFbn0ECM-4tpvWMA-ttBp2ACmUaS",
+      "name": "עותק של [עושים תוכנה] הצצה לעולם ה-EMBEDDED.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "17IRnUyd8vqcbDwWTbXfl5rqIs-hDjPe6": {
+      "id": "17IRnUyd8vqcbDwWTbXfl5rqIs-hDjPe6",
+      "name": "עותק של [עושים תוכנה] עיבוד Big Data ב-Scale עצום!.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "1HbdLe_xTY0lgUi9twa8StWo4N_5ckHjR": {
+      "id": "1HbdLe_xTY0lgUi9twa8StWo4N_5ckHjR",
+      "name": "עותק של [עושים תוכנה] קוד פתוח - הגורמים החשובים להצלחה.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "1J2wK9Jab-87zE5TUIfye7qCjQ2yv5n_s": {
+      "id": "1J2wK9Jab-87zE5TUIfye7qCjQ2yv5n_s",
+      "name": "עותק של [עושים תוכנה] ממפתח למנהל המדריך המלא.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "1Vcd2lzfUBXau5m5OSFHxbUzSFfeeX2wW": {
+      "id": "1Vcd2lzfUBXau5m5OSFHxbUzSFfeeX2wW",
+      "name": "עותק של [עושים תוכנה] המטרה Frictionless Development.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "1jvLgM2Hb_qAXcGBeMExq64F44rABUMuf": {
+      "id": "1jvLgM2Hb_qAXcGBeMExq64F44rABUMuf",
+      "name": "עותק של [עושים תוכנה] שאלת השאלות - שפה סטטית או דינאמית.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "1mvT8DwyukNiXY36-RpSTKQAxihCsxwMg": {
+      "id": "1mvT8DwyukNiXY36-RpSTKQAxihCsxwMg",
+      "name": "עותק של [עושים תוכנה] היכולת הנסתרת של WEB WORKERS - JAVASCRIPT.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "1w9drH-5Bitll2kcXWradk48CQpBJ4WvI": {
+      "id": "1w9drH-5Bitll2kcXWradk48CQpBJ4WvI",
+      "name": "עותק של [עושים תוכנה] מבוא לבינה מלאכותית ולמידת מכונה.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "1yIGkwtYAFQ8sX3g09xo9PogHTdTwOnEc": {
+      "id": "1yIGkwtYAFQ8sX3g09xo9PogHTdTwOnEc",
+      "name": "עותק של [עושים תוכנה] AI בעולם האמיתי.mp3",
+      "createdTime": "2026-11-03T09:58:00.576Z"
+    },
+    "1IaVuYu4r4b6k-vUe3GlNZ6SV10EqsWZ1": {
+      "id": "1IaVuYu4r4b6k-vUe3GlNZ6SV10EqsWZ1",
+      "name": "עותק של [עושים תוכנה] לכתוב קוד בחושך מוחלט.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "1P_zJVeXKuJOUszCjFb7268ZDs8TN_oUZ": {
+      "id": "1P_zJVeXKuJOUszCjFb7268ZDs8TN_oUZ",
+      "name": "עותק של [עושים תוכנה] איך להפוך לפרילאנס מצליח.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "1VH8U9sVHGDQEh3R0uupeEoWO1JtaRGmq": {
+      "id": "1VH8U9sVHGDQEh3R0uupeEoWO1JtaRGmq",
+      "name": "עותק של [עושים תוכנה] CSS - הפרק שאסור לכם לפספס.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "1WaZ7tr6NUbfuxlpIaGPsHNFHiLsOib2Z": {
+      "id": "1WaZ7tr6NUbfuxlpIaGPsHNFHiLsOib2Z",
+      "name": "עותק של [עושים תוכנה] מה הקשר בין האקרים וקוד פתוח.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "1XGXMmYVe_r5vI026x_tSUJMsQDvGuGkU": {
+      "id": "1XGXMmYVe_r5vI026x_tSUJMsQDvGuGkU",
+      "name": "עותק של [עושים תוכנה] DATABASES 2020.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "1_vzOn4p3ygcjZZn3C_NkiU8TTEyLjsHn": {
+      "id": "1_vzOn4p3ygcjZZn3C_NkiU8TTEyLjsHn",
+      "name": "עותק של [עושים תוכנה] לזרוק קוד לפח אריק גלנסקי, HiredScore.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "1arj07l2QtisWL6BAQSejch7OXG65So2t": {
+      "id": "1arj07l2QtisWL6BAQSejch7OXG65So2t",
+      "name": "עותק של [עושים תוכנה] הפכתי לפרילאנסר! מה עושים עכשיו.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "1kTOtSUtDDCmdDuIxpCs_5FdMqXp_9q-Q": {
+      "id": "1kTOtSUtDDCmdDuIxpCs_5FdMqXp_9q-Q",
+      "name": "עותק של [עושים תוכנה] איך בוחרים Database.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "1pzc1ec8_1ukRAQOsT44YhXZRxbnO2Wx8": {
+      "id": "1pzc1ec8_1ukRAQOsT44YhXZRxbnO2Wx8",
+      "name": "עותק של [עושים תוכנה] חושבים בגדול BIG DATA.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "1qQsDq_oyoFADlaDLHv9KqfOltke9cXNN": {
+      "id": "1qQsDq_oyoFADlaDLHv9KqfOltke9cXNN",
+      "name": "עותק של [עושים תוכנה] כותבים טסטים מודרנים לMicro-services.mp3",
+      "createdTime": "2026-11-03T09:57:53.666Z"
+    },
+    "18eK6P3DRJIpGt9dyHAgS1CIojRLmeX4z": {
+      "id": "18eK6P3DRJIpGt9dyHAgS1CIojRLmeX4z",
+      "name": "עותק של [עושים תוכנה] אלגוריתם לקריירה מוצלחת.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1HcIKBb7vt7jZNY66OKVwNvw_JRghdM9A": {
+      "id": "1HcIKBb7vt7jZNY66OKVwNvw_JRghdM9A",
+      "name": "עותק של [עושים תוכנה] למה שפות ו-Frameworks ממריאות ומתרסקות.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1IEt-Mx5xmfw_NZVlau2DY_ZBd-lcFvk7": {
+      "id": "1IEt-Mx5xmfw_NZVlau2DY_ZBd-lcFvk7",
+      "name": "עותק של [עושים תוכנה] מבוא ל-NLP לתקשר עם המחשב בטבעיות.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1LDrTpG5i5CvUUUPVs5CcHXJgrvJOIpDE": {
+      "id": "1LDrTpG5i5CvUUUPVs5CcHXJgrvJOIpDE",
+      "name": "עותק של [עושים תוכנה] לא כל הנוצץ זהב – עולם ה MicroServices.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1NWksjGCuSU7sn50JVNGAu1Pd-yUYp1X7": {
+      "id": "1NWksjGCuSU7sn50JVNGAu1Pd-yUYp1X7",
+      "name": "עותק של [עושים תוכנה] עונים תוכנה – ארכיטקטורה.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1PeqA8momL9dgjDysvpe5j9VV4dFaDdKS": {
+      "id": "1PeqA8momL9dgjDysvpe5j9VV4dFaDdKS",
+      "name": "עותק של [עושים תוכנה] הארכיטקטורה של React Native.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1fcgzbH10xPyYBRaqYsRRkJMMQkUsEU5r": {
+      "id": "1fcgzbH10xPyYBRaqYsRRkJMMQkUsEU5r",
+      "name": "עותק של [עושים תוכנה] לנהל קונטיינרים במים סוערים.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1qft_jfKEAdgrp9FsmOQlVU0r8yqfvwX4": {
+      "id": "1qft_jfKEAdgrp9FsmOQlVU0r8yqfvwX4",
+      "name": "עותק של [עושים תוכנה] הסודות הכמוסים של המראיינים בעולם התוכנה.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1rtzfcSu37L1hbt6EidnFiSZx4f7DrELn": {
+      "id": "1rtzfcSu37L1hbt6EidnFiSZx4f7DrELn",
+      "name": "עותק של [עושים תוכנה] כותבים קוד בסקייל עם Microfrontends.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1s5IOVMQXXlp1u0FCsk9-XDC6kxcfKVqV": {
+      "id": "1s5IOVMQXXlp1u0FCsk9-XDC6kxcfKVqV",
+      "name": "עותק של [עושים תוכנה] הכל נמצא בפרטים הקטנים Microservices לעומק.mp3",
+      "createdTime": "2026-11-03T09:57:48.021Z"
+    },
+    "1G5wnw13ofuCP1YckZlLduxUM6Ugb1o9e": {
+      "id": "1G5wnw13ofuCP1YckZlLduxUM6Ugb1o9e",
+      "name": "עותק של [עושים תוכנה] איך מאבחנים ופותרים בעיות ביצועים בקוד.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1IuS0AA4NHlh8scVax7MvSoflZ_dPRDFa": {
+      "id": "1IuS0AA4NHlh8scVax7MvSoflZ_dPRDFa",
+      "name": "עותק של [עושים תוכנה] האם Flutter היא הדבר הבא בפיתוח אפליקציות.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1Nq37CfPgwsHzHPNYYjuBZE0FhbhT3bns": {
+      "id": "1Nq37CfPgwsHzHPNYYjuBZE0FhbhT3bns",
+      "name": "עותק של [עושים תוכנה] נכנסים לארכיטקטורה של Flutter.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1Os1hzAKqo7F6DG4Fv8CyqZqrl9BdyG3h": {
+      "id": "1Os1hzAKqo7F6DG4Fv8CyqZqrl9BdyG3h",
+      "name": "עותק של [עושים תוכנה] האבולוציה של השרתים ו-Serverless.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1TCKCr9FBvHJ1yAlUJoVyXrVwNSA3MCfp": {
+      "id": "1TCKCr9FBvHJ1yAlUJoVyXrVwNSA3MCfp",
+      "name": "עותק של [עושים תוכנה] המגבלות של Serverless בעולם ה-Data Science.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1aJRs0vLB-WM4wD3zi-a2S0LXDAeZ8IZh": {
+      "id": "1aJRs0vLB-WM4wD3zi-a2S0LXDAeZ8IZh",
+      "name": "עותק של [עושים תוכנה] איך כותבים API מנצח.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1dNb1O2I6WlAYdv4zJq_Lh_hg2OzxW_lt": {
+      "id": "1dNb1O2I6WlAYdv4zJq_Lh_hg2OzxW_lt",
+      "name": "עותק של [עושים תוכנה] האם Web Components ישנו את פני עולם ה-Frontend.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1rIASwSW53Kk5Tvt0uRHDE4YFzeBLgf59": {
+      "id": "1rIASwSW53Kk5Tvt0uRHDE4YFzeBLgf59",
+      "name": "עותק של [עושים תוכנה] Vue.js – עוד טרנד חולף או שינוי אמיתי.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1tD3lCbETAbvl7UcusY8cmrpYOFL62yjY": {
+      "id": "1tD3lCbETAbvl7UcusY8cmrpYOFL62yjY",
+      "name": "עותק של [עושים תוכנה] להתאהב בקוד באמצעות פרויקטי צד.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1xtONP41Fg0etT0I9JKWvEzEr_vRJ0Y-E": {
+      "id": "1xtONP41Fg0etT0I9JKWvEzEr_vRJ0Y-E",
+      "name": "עותק של [עושים תוכנה] API של מקצוענים.mp3",
+      "createdTime": "2026-11-03T09:57:42.114Z"
+    },
+    "1DnrpunE_qXQBdJBghvuSzWr2NBgRjzTX": {
+      "id": "1DnrpunE_qXQBdJBghvuSzWr2NBgRjzTX",
+      "name": "עותק של [עושים תוכנה] בואו נמשיך לדבר על React – חלק ב׳.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1KxxnH3AAEImeY8pVtsW_tJ9uZftY0LPv": {
+      "id": "1KxxnH3AAEImeY8pVtsW_tJ9uZftY0LPv",
+      "name": "עותק של [עושים תוכנה] מג'וניור לסניור – Best Practices!.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1VmXRJtTxlWDxnjTDlJ1_zXiniULgq6m4": {
+      "id": "1VmXRJtTxlWDxnjTDlJ1_zXiniULgq6m4",
+      "name": "עותק של [עושים תוכנה] איך נולד Node.js.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1WDcbCuvldekA5mc9jQBjMEfWN5ejfw1I": {
+      "id": "1WDcbCuvldekA5mc9jQBjMEfWN5ejfw1I",
+      "name": "עותק של [עושים תוכנה] לכתוב טסטים בהנאה – ככה עושים את זה!.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1inFTsFysTsI0iWQgbK48nb--6aVNXXDN": {
+      "id": "1inFTsFysTsI0iWQgbK48nb--6aVNXXDN",
+      "name": "עותק של [עושים תוכנה] בוטים בSlack, בוטים בTwitch בוטים בכל מקום!.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1nLn-qID0gwASij3HJM8tNxlV9z43E546": {
+      "id": "1nLn-qID0gwASij3HJM8tNxlV9z43E546",
+      "name": "עותק של [עושים תוכנה] קוד מאובטח ומירי רגב = כפיים.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1oRx0Lo59aAMKmJyG4qs8qBL0wEFC2ZOm": {
+      "id": "1oRx0Lo59aAMKmJyG4qs8qBL0wEFC2ZOm",
+      "name": "עותק של [עושים תוכנה] איך ייראה המפתח החדש בעידן הMicro Services.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1p6VsKedwjLhZySW6SePFjdand1OV43cb": {
+      "id": "1p6VsKedwjLhZySW6SePFjdand1OV43cb",
+      "name": "עותק של [עושים תוכנה]  Node.js – גם יפה וגם אופה – חלק ב'.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1uRk3OrqwOyzHOWJrUh4Sl-KG-bvplHRz": {
+      "id": "1uRk3OrqwOyzHOWJrUh4Sl-KG-bvplHRz",
+      "name": "עותק של [עושים תוכנה] הדי.אנ.איי הסודי של Google לשיתוף קוד נכון.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1v-169pFRF6yZDEdcPQ8dB9P9WiJHiPWf": {
+      "id": "1v-169pFRF6yZDEdcPQ8dB9P9WiJHiPWf",
+      "name": "עותק של [עושים תוכנה] בואו נדבר על React – חלק א׳.mp3",
+      "createdTime": "2026-11-03T09:57:36.119Z"
+    },
+    "1BWaLKf8MPFbJ6uziLqTQ_andNP6yJk32": {
+      "id": "1BWaLKf8MPFbJ6uziLqTQ_andNP6yJk32",
+      "name": "עותק של [עושים תוכנה] אין זכות קיום לאנשי QA – יוסי תאגורי, מנכ״ל Missing Link AI.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
+    },
+    "1BbAtOiIlcIY7Wh-Zp0pmdypck5Rts66j": {
+      "id": "1BbAtOiIlcIY7Wh-Zp0pmdypck5Rts66j",
+      "name": "עותק של [עושים תוכנה] CICD גם אתם יכולים!.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
+    },
+    "1E56t2oNbp771EToZgxX3qpwtauePTJHY": {
+      "id": "1E56t2oNbp771EToZgxX3qpwtauePTJHY",
+      "name": "עותק של [עושים תוכנה] מאחורי הקלעים של פיתוח Personal Assistant.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
+    },
+    "1FS5LxxWIuWv45ECWHVY_p7frR1j4S-Es": {
+      "id": "1FS5LxxWIuWv45ECWHVY_p7frR1j4S-Es",
+      "name": "עותק של [עושים תוכנה] מתכנתים על ארדואינו בלי להתחשמל.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
+    },
+    "1dVp9EjXeTdhQCKIXtSGKyeOt3el-e9rf": {
+      "id": "1dVp9EjXeTdhQCKIXtSGKyeOt3el-e9rf",
+      "name": "עותק של [עושים תוכנה] להיות שכיר זה ה-Obvious.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
+    },
+    "1fQpP70-ZEOTvzt4ZZ69OSqhg15n74p9f": {
+      "id": "1fQpP70-ZEOTvzt4ZZ69OSqhg15n74p9f",
+      "name": "עותק של [עושים תוכנה] האם יש קשר בין מוזיקה לתוכנה – אלון שחם, יזם ומייסד Compoze.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
+    },
+    "1jY4FGnPxzmcI9QtdfZPqQYYZzNJO4TwS": {
+      "id": "1jY4FGnPxzmcI9QtdfZPqQYYZzNJO4TwS",
+      "name": "עותק של [עושים תוכנה] איך להתחיל בעולם הקוד הפתוח בנימין גרינבאום, מפתח בכיר ב Node.js.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
+    },
+    "13vAzLuz2OZwyiZ4P95p2VEpmWr5gG8CJ": {
+      "id": "13vAzLuz2OZwyiZ4P95p2VEpmWr5gG8CJ",
+      "name": "עותק של [עושים תוכנה] איך מחליפים גלגלים תוך כדי תנועה – עינת אור, CTO של SimilarWeb.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
+    },
+    "1AjsFC-7QpLy4saMvefNIZbnHRC_58rMk": {
+      "id": "1AjsFC-7QpLy4saMvefNIZbnHRC_58rMk",
+      "name": "עותק של [עושים תוכנה] לארוז קוד ולשלוח – קונטיינרים וקוברנטיס הסיפור האמיתי.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
+    },
+    "1GnXCtlmvILYuWbUSNsKlEf88mps63PaK": {
+      "id": "1GnXCtlmvILYuWbUSNsKlEf88mps63PaK",
+      "name": "עותק של [עושים תוכנה] מצילים חיי אדם באמצעות Deep Learning.mp3",
+      "createdTime": "2026-11-03T09:57:29.366Z"
     },
     "1dBdr6KImnB4MA4GB-iq8V-fR0_RRi6ht": {
       "id": "1dBdr6KImnB4MA4GB-iq8V-fR0_RRi6ht",
