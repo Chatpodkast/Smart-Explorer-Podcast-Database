@@ -548,6 +548,7 @@
     "1qnRa0iCtNF-hDHwgzfsCIaYoKsTNjgO3": {
       "name": "שונות",
       "subFolders": [
+        "1l63U7DKo6eZHBxYnTyiLZlJ2vdso0TSA",
         "14jqVtiWPBCNY72HMYW8Zp1INdjM3GFa-",
         "15_Hds40-JX2q6HbLtp4s5Ubo3MO7GHB6",
         "1coRxCRLxYL7P7QRTz8r_hTDXCp-BUFsH",
@@ -22048,6 +22049,22 @@
         "1prnRJlebqH5cavZ7_GPd63b5xdhOKWPK",
         "15DhGlmEr6j3HYajcCzah9ovn3iKQxCB8",
         "1nNYlDv-L9QRHZ10robyC24vLMTVCCNyD"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1l63U7DKo6eZHBxYnTyiLZlJ2vdso0TSA": {
+      "name": "מבוא לקסם",
+      "subFolders": [],
+      "files": [
+        "1Idf21OtOxEh-2upd9GDvYpa-tWhMcrF2",
+        "1T8gI1HUL8Iy3dj9XZXPDJs6LoDpUgrFZ",
+        "1qEX3anAxc72XCQhfbQCRELK9z0h9Riq7",
+        "1CdrchtP3FLEqL6ySXP9a22BZiiOWdjzb",
+        "1vfnPeso2-_QN61lKs8vB9kqq-FMKALvk",
+        "1tuKiLiwpDBxNOn2-dam0B4r4LceK5jmn",
+        "1nwS12849Hh0EJZ6LthEVh-M3wPW-fJHE",
+        "1bLhMns1TA2lQJeYxgSUMYXyV5TJ2Wd0g"
       ],
       "processed": true,
       "subFoldersFetched": true
@@ -126562,6 +126579,46 @@
       "id": "1nNYlDv-L9QRHZ10robyC24vLMTVCCNyD",
       "name": "פרק 40 יונתן החשמונאי.mp3",
       "createdTime": "2025-09-25T14:04:17.415Z"
+    },
+    "1Idf21OtOxEh-2upd9GDvYpa-tWhMcrF2": {
+      "id": "1Idf21OtOxEh-2upd9GDvYpa-tWhMcrF2",
+      "name": "אלבוס דמבלדור המסע הפסיכולוגי.mp3",
+      "createdTime": "2026-11-21T18:28:56.613Z"
+    },
+    "1T8gI1HUL8Iy3dj9XZXPDJs6LoDpUgrFZ": {
+      "id": "1T8gI1HUL8Iy3dj9XZXPDJs6LoDpUgrFZ",
+      "name": "גבולות הקסם.mp3",
+      "createdTime": "2026-11-21T18:28:56.613Z"
+    },
+    "1qEX3anAxc72XCQhfbQCRELK9z0h9Riq7": {
+      "id": "1qEX3anAxc72XCQhfbQCRELK9z0h9Riq7",
+      "name": "הילד המקולל.mp3",
+      "createdTime": "2026-11-21T18:28:56.613Z"
+    },
+    "1CdrchtP3FLEqL6ySXP9a22BZiiOWdjzb": {
+      "id": "1CdrchtP3FLEqL6ySXP9a22BZiiOWdjzb",
+      "name": "לופין.mp3",
+      "createdTime": "2026-11-21T18:28:56.613Z"
+    },
+    "1vfnPeso2-_QN61lKs8vB9kqq-FMKALvk": {
+      "id": "1vfnPeso2-_QN61lKs8vB9kqq-FMKALvk",
+      "name": "סרטי הארי פוטר.m4a",
+      "createdTime": "2026-11-21T18:28:56.613Z"
+    },
+    "1tuKiLiwpDBxNOn2-dam0B4r4LceK5jmn": {
+      "id": "1tuKiLiwpDBxNOn2-dam0B4r4LceK5jmn",
+      "name": "עולם הקוסמים עולה למשפט.mp3",
+      "createdTime": "2026-11-21T18:28:56.613Z"
+    },
+    "1nwS12849Hh0EJZ6LthEVh-M3wPW-fJHE": {
+      "id": "1nwS12849Hh0EJZ6LthEVh-M3wPW-fJHE",
+      "name": "תשאול וחקירות בעולם הארי פוטר חלק ב.mp3",
+      "createdTime": "2026-11-21T18:28:56.613Z"
+    },
+    "1bLhMns1TA2lQJeYxgSUMYXyV5TJ2Wd0g": {
+      "id": "1bLhMns1TA2lQJeYxgSUMYXyV5TJ2Wd0g",
+      "name": "תשאול וחקירות בעולם הארי פוטר.mp3",
+      "createdTime": "2026-11-21T18:28:56.613Z"
     },
     "1HBYfK9cJfwsUCdLsvCPbAWTKCRW1L4k5": {
       "id": "1HBYfK9cJfwsUCdLsvCPbAWTKCRW1L4k5",
