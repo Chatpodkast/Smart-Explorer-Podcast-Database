@@ -440,6 +440,7 @@
     "1jUcwLYKchuObgsOZw26uemuPUmZzoero": {
       "name": "כלכלה",
       "subFolders": [
+        "10r2j4PR4xjhPdq_cgy3F2jnjhDKzUa6U",
         "1-kBUS9eY47Hl28DOFqDSLo_OQh6P6JhW",
         "1aPHQs8nphH-USj-mmggQLu_9Cxkcji4Q",
         "1eMJItxGJbQCpzmxkLfIIdA8vzyFZZ8Tz",
@@ -18917,6 +18918,24 @@
         "1zUi9U8Ew0dnTfiXW1xbisjPGF9bIfPC8",
         "18XoNESpbhuT5epbUK86UR9io5rk_x59C",
         "1ZBzfz6wHR1IqxuSdr-0UEqxhprJnG0F7"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "10r2j4PR4xjhPdq_cgy3F2jnjhDKzUa6U": {
+      "name": "ידע שווה כסף",
+      "subFolders": [],
+      "files": [
+        "1IXF_kwKhMQ_ALMApgGkZIwdiPm4rADYJ",
+        "1PTn2wcs_gTxZ6OffhVdPCHzcu8spgjJe",
+        "1QlhFUYmCgW-7g18kJq8VNcINlVsVNAtx",
+        "1_ZyPFgd0pEqOtZjQN6d7LKg1uKdCYPPz",
+        "1hEFs9qakCnUB7kfoNYeLqZNNAMwoCL_-",
+        "1i3knRaFe6LZGbXONijkQT-ZR-d8jTrfH",
+        "1k5oG8WvpAYVAIGRZ7sp7DpkWt-LHevXB",
+        "1qSQMS5fjUWdypc30YlESWVqN_JDs83XF",
+        "1w9EnjsPf4CaMm_rss1L6j8Vqd56pA15O",
+        "1x1A97h42HUxk6vB8to7FACJ7z0TS_X9V"
       ],
       "processed": true,
       "subFoldersFetched": true
@@ -113471,6 +113490,56 @@
       "id": "1ZBzfz6wHR1IqxuSdr-0UEqxhprJnG0F7",
       "name": "בתוך החטיבה החרדית הראשונה.mp3",
       "createdTime": "2025-09-25T14:37:40.199Z"
+    },
+    "1IXF_kwKhMQ_ALMApgGkZIwdiPm4rADYJ": {
+      "id": "1IXF_kwKhMQ_ALMApgGkZIwdiPm4rADYJ",
+      "name": "עותק של 05 - למה כולנו חייבים להשקיע את הכסף שלנו ומאיפה ב.m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
+    },
+    "1PTn2wcs_gTxZ6OffhVdPCHzcu8spgjJe": {
+      "id": "1PTn2wcs_gTxZ6OffhVdPCHzcu8spgjJe",
+      "name": "עותק של 03 - איך מתכוננים להוצאות בלתי צפויות שיכולות למוט.m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
+    },
+    "1QlhFUYmCgW-7g18kJq8VNcINlVsVNAtx": {
+      "id": "1QlhFUYmCgW-7g18kJq8VNcINlVsVNAtx",
+      "name": "עותק של 10 - מה זו השקעה בפמילי אופיס, ואילו שאלות מנחות י.m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
+    },
+    "1_ZyPFgd0pEqOtZjQN6d7LKg1uKdCYPPz": {
+      "id": "1_ZyPFgd0pEqOtZjQN6d7LKg1uKdCYPPz",
+      "name": "עותק של 06 - איך מתחילים להשקיע בשוק ההון ומה החסרונות + ה.m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
+    },
+    "1hEFs9qakCnUB7kfoNYeLqZNNAMwoCL_-": {
+      "id": "1hEFs9qakCnUB7kfoNYeLqZNNAMwoCL_-",
+      "name": "עותק של 01 - איך הקמנו את קהילת הפיננסים הגדולה בישראל (כב.m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
+    },
+    "1i3knRaFe6LZGbXONijkQT-ZR-d8jTrfH": {
+      "id": "1i3knRaFe6LZGbXONijkQT-ZR-d8jTrfH",
+      "name": "עותק של 08 - כל מה שרצית לדעת על אפשרויות השקעה בעולם הנדל.m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
+    },
+    "1k5oG8WvpAYVAIGRZ7sp7DpkWt-LHevXB": {
+      "id": "1k5oG8WvpAYVAIGRZ7sp7DpkWt-LHevXB",
+      "name": "עותק של 02 - שמיעה חובה לצעירים! למה פשוט חובה להשקיע מגיל.m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
+    },
+    "1qSQMS5fjUWdypc30YlESWVqN_JDs83XF": {
+      "id": "1qSQMS5fjUWdypc30YlESWVqN_JDs83XF",
+      "name": "עותק של 09 - מה היא תשואת מטרה ולמה היא הבסיס לכל ההשקעות .m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
+    },
+    "1w9EnjsPf4CaMm_rss1L6j8Vqd56pA15O": {
+      "id": "1w9EnjsPf4CaMm_rss1L6j8Vqd56pA15O",
+      "name": "עותק של 07 - מדריך בסיסי להשקעות בשוק ההון - במושגים שכל א.m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
+    },
+    "1x1A97h42HUxk6vB8to7FACJ7z0TS_X9V": {
+      "id": "1x1A97h42HUxk6vB8to7FACJ7z0TS_X9V",
+      "name": "עותק של 04 - מה חובה לעשות היום כדי להגשים את המטרות הפיננ.m4a",
+      "createdTime": "2026-12-14T17:37:47.049Z"
     },
     "1wQztnGcQQXbon3InrRkTlpBbLlAjQDI7": {
       "id": "1wQztnGcQQXbon3InrRkTlpBbLlAjQDI7",
