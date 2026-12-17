@@ -17917,7 +17917,9 @@
     },
     "1f1jN4RXAs4dTyDT68vrjUnMBDt2Ls8zS": {
       "name": "שיר אחד",
-      "subFolders": [],
+      "subFolders": [
+        "1jYRIx56WcUJ9Q9PpEAWWPMjzGdG5Te3Z"
+      ],
       "files": [
         "17ajXbTzwR1Kpamgs1p2uHJ3OObnqkzrM",
         "1cOo1zQZvaPDF3ferNgpq2m6ckxSxLXCM",
@@ -18800,6 +18802,10 @@
       "name": "הקרנף",
       "subFolders": [],
       "files": [
+        "1yWn3yBcJr7MaUNX6DPJixtFwSLpt-IeJ",
+        "1Eirqye4BCwq0kmfdi09bbf9_LIa5yrAg",
+        "1rfPEwjI-fddDB41GhCNjoss6NHsrnSEg",
+        "13HwV1yjsCAu5MhcWw2RBKyMLRWCt4xka",
         "1h6sLH1v5vo0RE3znGle5PpE1nBwXm7KJ",
         "1takXJxmHwKwZyNyjm4Da1wqZwKizRD2n",
         "1s0RXeIGIfZONfdjrkEzXKnKVyfQcvpvk",
@@ -18819,7 +18825,9 @@
     },
     "1Jm4DiZrxDzImeaUEkw2YSe4Uwev47x3x": {
       "name": "אחד ביום",
-      "subFolders": [],
+      "subFolders": [
+        "1nOFB1xhhlSYhSyjEAmcNNt0SA7dypoWP"
+      ],
       "files": [
         "12x046ErRp9u0h3wdx3xuVYylRNfHjzFq",
         "18-CatJHNcHmgK5YJ1kR9riQnjLdkoS6y",
@@ -25671,6 +25679,34 @@
       "processed": true,
       "subFoldersFetched": true
     },
+    "1jYRIx56WcUJ9Q9PpEAWWPMjzGdG5Te3Z": {
+      "name": "מ1924 עד 1904",
+      "subFolders": [],
+      "files": [
+        "1n6yorTT05qtCOSRCaNcn5VIuuMrB4QX9",
+        "1YbpCbUzMtMd5RYQQnXz3f7bUV1ermKTM",
+        "1arVteLgVis5dYXrCzzhSUi2yXsjUdVKW",
+        "1KbdaZEkUAsdVldt6VTj1IRD0p6T460Y5",
+        "1ogH9C9Jdto03TF4TTXY6SC5gyrRmrRH-",
+        "1jbgi95tgEN5g5KcOYIJEK--Dl0HhRkjU",
+        "1fs17RzCvWGMfeXCoNSitrx8vyA6ExYrz",
+        "1DtQ_mtgix_Ne-qfaZg2zMctOYFBzs9eD",
+        "1bOuUa0vkIRxFtxSLupJTHNXLyWJxiLov",
+        "1gWXXbhLKtlX5m7ZXZyQxqqjzdv2J9hlw",
+        "15ggQCqO_mDcxI8G5KuwPlkgkbEIWNUET",
+        "18EApaHnNyhZ6rXvLhMHZABqzdTFAcBIs",
+        "1PS_xEumLMfS78fPkTQFhnJTu82OgZbbM",
+        "1VrjFAGnOgO123Z_SkRbttW3P-87_3lng",
+        "1WUC_Ucf3guDJNfl-AF0x-cJt686-ExBK",
+        "1_a4BSHZvsKcBAESvrZcuZ6z32xDQ8txF",
+        "1c0n5mbN9NrChhqhmJ7Wbq4N9ZT8h15mu",
+        "1jBuquBqstsejflfwce67TNUEGqMIhvd-",
+        "1rZ8cknZKJQZAlEhQa8zF5JHYQ4aOAJt5",
+        "1tcDXtkFh9KCDPOS9DoLpVxhYgj_hCL-n"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
     "1TFTTGmk4b6zL__sz1BExmVcsh_RnHzxv": {
       "name": "עונה 2",
       "subFolders": [],
@@ -25814,6 +25850,24 @@
         "1hfZnGejuFitCUiax6YlHsxT4kTE8zFmX",
         "1lmY__8qKv2RQwf3o69AGPcWJ1CfAXNro",
         "1o4UD2PQXSI1qslxE5We6_EIr_qzz8MT8"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1nOFB1xhhlSYhSyjEAmcNNt0SA7dypoWP": {
+      "name": "עד  ה 17.12.2026",
+      "subFolders": [],
+      "files": [
+        "1k72DOUAnPGRbTea3MgX5I5bSyIyD2ggD",
+        "1K_wURw5u11-j42gfe1tYA_FelQ7PynVT",
+        "1wjeTLPt5ogWdf2h2UZm5xRUwpzghL5c3",
+        "1MA1JenGbVoZNBGOnUYfZyCtt90_HYdP_",
+        "1z5AKOwBqVdf-o5iSv5CPfVmvsoK6Rh7B",
+        "1t8fKHsHApMLoyGVD4jEScOllmkib3n0j",
+        "1pLOtpQW1sUGhiNvCJjw1NXWfj1UTXONv",
+        "1neuraWQ0OCuyMt9OScZre79dn6A3H5Ry",
+        "1fHNuy9RokI4LEOn0njA0ruwVwwXhKQhd",
+        "1VB9UY9uTb0CwfpC-QZvPzBFLIQtmiHfE"
       ],
       "processed": true,
       "subFoldersFetched": true
@@ -112941,6 +112995,26 @@
       "name": "האמת שקשה לספר- פשעי המין של חמאס.mp3",
       "createdTime": "2025-10-20T18:05:41.031Z"
     },
+    "1yWn3yBcJr7MaUNX6DPJixtFwSLpt-IeJ": {
+      "id": "1yWn3yBcJr7MaUNX6DPJixtFwSLpt-IeJ",
+      "name": "פרק 522 - מעגל השו״ת הקרנף.mp3",
+      "createdTime": "2026-12-17T20:16:46.163Z"
+    },
+    "1Eirqye4BCwq0kmfdi09bbf9_LIa5yrAg": {
+      "id": "1Eirqye4BCwq0kmfdi09bbf9_LIa5yrAg",
+      "name": "פרק 521 - הקלטות רונן בר הקרנף.mp3",
+      "createdTime": "2026-12-17T20:16:41.043Z"
+    },
+    "1rfPEwjI-fddDB41GhCNjoss6NHsrnSEg": {
+      "id": "1rfPEwjI-fddDB41GhCNjoss6NHsrnSEg",
+      "name": "פרק 520 - הכללים החדשים במשרד החוץ הקרנף.mp3",
+      "createdTime": "2026-12-17T20:16:38.152Z"
+    },
+    "13HwV1yjsCAu5MhcWw2RBKyMLRWCt4xka": {
+      "id": "13HwV1yjsCAu5MhcWw2RBKyMLRWCt4xka",
+      "name": "פרק 519 - איש לא נשך כלב הקרנף.mp3",
+      "createdTime": "2026-12-17T20:16:38.152Z"
+    },
     "1h6sLH1v5vo0RE3znGle5PpE1nBwXm7KJ": {
       "id": "1h6sLH1v5vo0RE3znGle5PpE1nBwXm7KJ",
       "name": "פרק 510 - זה הכל הצגה הקרנף.mp3",
@@ -139016,6 +139090,106 @@
       "name": "פרק 2 - סליחות ועמאיית.mp3",
       "createdTime": "2025-10-05T12:09:58.891Z"
     },
+    "1n6yorTT05qtCOSRCaNcn5VIuuMrB4QX9": {
+      "id": "1n6yorTT05qtCOSRCaNcn5VIuuMrB4QX9",
+      "name": "עותק של 0001 - ינקל'ה ריצ'קין כלבלב רוקנ'רול.mp3",
+      "createdTime": "2026-12-17T23:14:30.452Z"
+    },
+    "1YbpCbUzMtMd5RYQQnXz3f7bUV1ermKTM": {
+      "id": "1YbpCbUzMtMd5RYQQnXz3f7bUV1ermKTM",
+      "name": "עותק של 0002 - מועדון קרב.mp3",
+      "createdTime": "2026-12-17T23:14:27.328Z"
+    },
+    "1arVteLgVis5dYXrCzzhSUi2yXsjUdVKW": {
+      "id": "1arVteLgVis5dYXrCzzhSUi2yXsjUdVKW",
+      "name": "עותק של 0003 - מהפכת בוקטוק.mp3",
+      "createdTime": "2026-12-17T23:14:23.335Z"
+    },
+    "1KbdaZEkUAsdVldt6VTj1IRD0p6T460Y5": {
+      "id": "1KbdaZEkUAsdVldt6VTj1IRD0p6T460Y5",
+      "name": "עותק של 0004 - חיבוק דב.mp3",
+      "createdTime": "2026-12-17T23:14:19.381Z"
+    },
+    "1ogH9C9Jdto03TF4TTXY6SC5gyrRmrRH-": {
+      "id": "1ogH9C9Jdto03TF4TTXY6SC5gyrRmrRH-",
+      "name": "עותק של 0005 - מאחורי המילים.mp3",
+      "createdTime": "2026-12-17T23:14:15.256Z"
+    },
+    "1jbgi95tgEN5g5KcOYIJEK--Dl0HhRkjU": {
+      "id": "1jbgi95tgEN5g5KcOYIJEK--Dl0HhRkjU",
+      "name": "עותק של 0006 - אימת הסופרים.mp3",
+      "createdTime": "2026-12-17T23:14:12.015Z"
+    },
+    "1fs17RzCvWGMfeXCoNSitrx8vyA6ExYrz": {
+      "id": "1fs17RzCvWGMfeXCoNSitrx8vyA6ExYrz",
+      "name": "עותק של 0007 - ההזדמנות שהוחמצה.mp3",
+      "createdTime": "2026-12-17T23:14:09.049Z"
+    },
+    "1DtQ_mtgix_Ne-qfaZg2zMctOYFBzs9eD": {
+      "id": "1DtQ_mtgix_Ne-qfaZg2zMctOYFBzs9eD",
+      "name": "עותק של 0008 - ומותר האדם מן הבהמה אין.mp3",
+      "createdTime": "2026-12-17T23:14:04.185Z"
+    },
+    "1bOuUa0vkIRxFtxSLupJTHNXLyWJxiLov": {
+      "id": "1bOuUa0vkIRxFtxSLupJTHNXLyWJxiLov",
+      "name": "עותק של 0010 - רגע של יצירה הוא רגע של חולשה.mp3",
+      "createdTime": "2026-12-17T23:14:03.769Z"
+    },
+    "1gWXXbhLKtlX5m7ZXZyQxqqjzdv2J9hlw": {
+      "id": "1gWXXbhLKtlX5m7ZXZyQxqqjzdv2J9hlw",
+      "name": "עותק של 0009 - לרקוד עם דמעות בעיניים.mp3",
+      "createdTime": "2026-12-17T23:14:03.769Z"
+    },
+    "15ggQCqO_mDcxI8G5KuwPlkgkbEIWNUET": {
+      "id": "15ggQCqO_mDcxI8G5KuwPlkgkbEIWNUET",
+      "name": "עותק של 0011 - והבוקר הלח יתפחם מברק יחידי.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
+    "18EApaHnNyhZ6rXvLhMHZABqzdTFAcBIs": {
+      "id": "18EApaHnNyhZ6rXvLhMHZABqzdTFAcBIs",
+      "name": "עותק של 0019 - אולי אפשר להדליק פנס בודד.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
+    "1PS_xEumLMfS78fPkTQFhnJTu82OgZbbM": {
+      "id": "1PS_xEumLMfS78fPkTQFhnJTu82OgZbbM",
+      "name": "עותק של 0014 - קיראו לו ישמעאל.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
+    "1VrjFAGnOgO123Z_SkRbttW3P-87_3lng": {
+      "id": "1VrjFAGnOgO123Z_SkRbttW3P-87_3lng",
+      "name": "עותק של 0012 - פיירוז מרימה שפתיים לשמיים.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
+    "1WUC_Ucf3guDJNfl-AF0x-cJt686-ExBK": {
+      "id": "1WUC_Ucf3guDJNfl-AF0x-cJt686-ExBK",
+      "name": "עותק של 0013 - איש המילה הכתובה.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
+    "1_a4BSHZvsKcBAESvrZcuZ6z32xDQ8txF": {
+      "id": "1_a4BSHZvsKcBAESvrZcuZ6z32xDQ8txF",
+      "name": "עותק של 0016 - מרק השעועית של ציבי גבע.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
+    "1c0n5mbN9NrChhqhmJ7Wbq4N9ZT8h15mu": {
+      "id": "1c0n5mbN9NrChhqhmJ7Wbq4N9ZT8h15mu",
+      "name": "עותק של 0018 - מי שלא בוגד בעצמו, כלוא.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
+    "1jBuquBqstsejflfwce67TNUEGqMIhvd-": {
+      "id": "1jBuquBqstsejflfwce67TNUEGqMIhvd-",
+      "name": "עותק של 0017 - חלב ודבש היו השקרים שלהם.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
+    "1rZ8cknZKJQZAlEhQa8zF5JHYQ4aOAJt5": {
+      "id": "1rZ8cknZKJQZAlEhQa8zF5JHYQ4aOAJt5",
+      "name": "עותק של 0020 - האהבה על פי רשב י.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
+    "1tcDXtkFh9KCDPOS9DoLpVxhYgj_hCL-n": {
+      "id": "1tcDXtkFh9KCDPOS9DoLpVxhYgj_hCL-n",
+      "name": "עותק של 0015 - הלוויתן של חוה אלברשטיין.mp3",
+      "createdTime": "2026-12-17T23:14:00.293Z"
+    },
     "1ePpJfWJtajXufXg68CYux5ByHd3MkdAO": {
       "id": "1ePpJfWJtajXufXg68CYux5ByHd3MkdAO",
       "name": "פרק 07 אדמונד קמפר 'הענק הנחמד' (פרק אחרון לעונה).mp3",
@@ -139390,6 +139564,56 @@
       "id": "1o4UD2PQXSI1qslxE5We6_EIr_qzz8MT8",
       "name": "פרק 03 תכירו ישראל קיז.mp3",
       "createdTime": "2025-10-20T14:13:42.324Z"
+    },
+    "1k72DOUAnPGRbTea3MgX5I5bSyIyD2ggD": {
+      "id": "1k72DOUAnPGRbTea3MgX5I5bSyIyD2ggD",
+      "name": "0004 - לאן צועדת הממשלה.mp3",
+      "createdTime": "2026-12-17T20:26:22.314Z"
+    },
+    "1K_wURw5u11-j42gfe1tYA_FelQ7PynVT": {
+      "id": "1K_wURw5u11-j42gfe1tYA_FelQ7PynVT",
+      "name": "0005 - הרוצח שהפך למנכ״ל.mp3",
+      "createdTime": "2026-12-17T20:26:22.314Z"
+    },
+    "1wjeTLPt5ogWdf2h2UZm5xRUwpzghL5c3": {
+      "id": "1wjeTLPt5ogWdf2h2UZm5xRUwpzghL5c3",
+      "name": "0006 - ראיתי שמעתי דב נבון.mp3",
+      "createdTime": "2026-12-17T20:26:22.314Z"
+    },
+    "1MA1JenGbVoZNBGOnUYfZyCtt90_HYdP_": {
+      "id": "1MA1JenGbVoZNBGOnUYfZyCtt90_HYdP_",
+      "name": "0007 - כשיהדות התורה עברה גוש.mp3",
+      "createdTime": "2026-12-17T20:26:22.314Z"
+    },
+    "1z5AKOwBqVdf-o5iSv5CPfVmvsoK6Rh7B": {
+      "id": "1z5AKOwBqVdf-o5iSv5CPfVmvsoK6Rh7B",
+      "name": "0008 - מה עושים חיילים אלבנים בעזה.mp3",
+      "createdTime": "2026-12-17T20:26:22.314Z"
+    },
+    "1t8fKHsHApMLoyGVD4jEScOllmkib3n0j": {
+      "id": "1t8fKHsHApMLoyGVD4jEScOllmkib3n0j",
+      "name": "0009 - וורן באפט האורקל מאומהה.mp3",
+      "createdTime": "2026-12-17T20:26:22.314Z"
+    },
+    "1pLOtpQW1sUGhiNvCJjw1NXWfj1UTXONv": {
+      "id": "1pLOtpQW1sUGhiNvCJjw1NXWfj1UTXONv",
+      "name": "0002 - ה ד י י ט הראשון של איזנקוט וטראמפ ·",
+      "createdTime": "2026-12-17T20:26:30.304Z"
+    },
+    "1neuraWQ0OCuyMt9OScZre79dn6A3H5Ry": {
+      "id": "1neuraWQ0OCuyMt9OScZre79dn6A3H5Ry",
+      "name": "0010 - עלה בידו.mp3",
+      "createdTime": "2026-12-17T20:26:22.314Z"
+    },
+    "1fHNuy9RokI4LEOn0njA0ruwVwwXhKQhd": {
+      "id": "1fHNuy9RokI4LEOn0njA0ruwVwwXhKQhd",
+      "name": "0003 - מחיר השינוי שיחה עם עפר שלח.mp3",
+      "createdTime": "2026-12-17T20:26:22.314Z"
+    },
+    "1VB9UY9uTb0CwfpC-QZvPzBFLIQtmiHfE": {
+      "id": "1VB9UY9uTb0CwfpC-QZvPzBFLIQtmiHfE",
+      "name": "0001 - הצומת של הרשימה המשותפת.mp3",
+      "createdTime": "2026-12-17T20:26:22.314Z"
     },
     "1_CDstLrnH_b47zG78XS1odDoaHYS5z62": {
       "id": "1_CDstLrnH_b47zG78XS1odDoaHYS5z62",
