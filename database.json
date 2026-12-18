@@ -3,6 +3,7 @@
     "1YvJzJJlKzKMunkYQWAqwFGK6VElIW-WT": {
       "name": "פודקאסטים - חדש",
       "subFolders": [
+        "1r7aCL3Itmhu-bNq3cGxoiK1eWwAggw9d",
         "1HHXw6k59YPDXy9wDuIwZR9jls5JYUEAx",
         "1EXEFRFc5QAElsTBeCejjZ51XKK_xIBS9",
         "1V-aN9o1KPBpCdOQmzf20wNFeSjNIbiQ1",
@@ -28,6 +29,15 @@
         "1qnRa0iCtNF-hDHwgzfsCIaYoKsTNjgO3",
         "1CoV6wMDpnIdr_ShPc5iVM9pY5o8GvD2q",
         "1rkNIWm2uZ3LKbmM1Qi1Gnefl3CWdrpIu"
+      ],
+      "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1r7aCL3Itmhu-bNq3cGxoiK1eWwAggw9d": {
+      "name": "כללי",
+      "subFolders": [
+        "1qt9gZT8QUMfZbfgJRdpT-hKuXawQKLoD"
       ],
       "files": [],
       "processed": true,
@@ -634,6 +644,15 @@
         "1c-Z7C5bVWmuM7vdNrQKknt-uCNYFy1xd"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1qt9gZT8QUMfZbfgJRdpT-hKuXawQKLoD": {
+      "name": "פודקאסט רצח",
+      "subFolders": [],
+      "files": [
+        "1M78bep6P_gvzr0MJLF4buURa1Dsedu90"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -17362,6 +17381,8 @@
       "name": "לא תשכח",
       "subFolders": [],
       "files": [
+        "1oYuzoXNdqcpXU7z6QxILEnWOHpftE7Y8",
+        "1qIDzTlEUEikyzhrKFPMFAldgXc3weVeD",
         "1Pu6IxqJOdzEbONZwT-vZwd7PADkEhZ_M",
         "14935XiAcN722DePmqXHJHDyILwGNqLQA",
         "1RPc_1nNhwasKG7R8jtJw0QnNc01wj33E",
@@ -32194,6 +32215,11 @@
       "id": "14b3lSHIr4TLxqNjelA12NiV_PsbnfLtw",
       "name": "מירי פורסט - ראיון גדול עם איש קטן - ניתאי יונה.mp3",
       "createdTime": "2025-10-23T17:27:31.490Z"
+    },
+    "1M78bep6P_gvzr0MJLF4buURa1Dsedu90": {
+      "id": "1M78bep6P_gvzr0MJLF4buURa1Dsedu90",
+      "name": "פרק 2 ).mp3",
+      "createdTime": "2026-12-18T03:29:46.241Z"
     },
     "14doDmM7Vw_KmDiNX_X516eNaW32OEzDK": {
       "id": "14doDmM7Vw_KmDiNX_X516eNaW32OEzDK",
@@ -107409,6 +107435,16 @@
       "id": "1E0dJcL5_AfNj-qLto42ihhb_1is3WIqH",
       "name": "פרק 00 הסכת חדש על השואה מהרגע שבו היא הסתיימה.mp3",
       "createdTime": "2025-11-06T18:44:44.207Z"
+    },
+    "1oYuzoXNdqcpXU7z6QxILEnWOHpftE7Y8": {
+      "id": "1oYuzoXNdqcpXU7z6QxILEnWOHpftE7Y8",
+      "name": "פרק 72 צועדים בעקבות אבא- האחים בניש (חלק א').mp3",
+      "createdTime": "2026-12-18T03:31:24.142Z"
+    },
+    "1qIDzTlEUEikyzhrKFPMFAldgXc3weVeD": {
+      "id": "1qIDzTlEUEikyzhrKFPMFAldgXc3weVeD",
+      "name": "פרק 75 חוזרים לעיירה- ניצול השואה אביגדור נוימן (חלק ב׳).mp3",
+      "createdTime": "2026-12-18T02:40:37.409Z"
     },
     "1Pu6IxqJOdzEbONZwT-vZwd7PADkEhZ_M": {
       "id": "1Pu6IxqJOdzEbONZwT-vZwd7PADkEhZ_M",
