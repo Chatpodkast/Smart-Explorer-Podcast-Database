@@ -37,6 +37,7 @@
     "1r7aCL3Itmhu-bNq3cGxoiK1eWwAggw9d": {
       "name": "כללי",
       "subFolders": [
+        "1aHbnKobGXfj6jzCgRtZMQK0XfC0fqNka",
         "1qt9gZT8QUMfZbfgJRdpT-hKuXawQKLoD"
       ],
       "files": [],
@@ -644,6 +645,15 @@
         "1c-Z7C5bVWmuM7vdNrQKknt-uCNYFy1xd"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1aHbnKobGXfj6jzCgRtZMQK0XfC0fqNka": {
+      "name": "עושים היסטוריה עם ערן ניצן Osim Historia",
+      "subFolders": [],
+      "files": [
+        "1AkxcIvBN5xxaju6NIO9OSvDtH9vbuoO5"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -32271,6 +32281,11 @@
       "id": "14b3lSHIr4TLxqNjelA12NiV_PsbnfLtw",
       "name": "מירי פורסט - ראיון גדול עם איש קטן - ניתאי יונה.mp3",
       "createdTime": "2025-10-23T17:27:31.490Z"
+    },
+    "1AkxcIvBN5xxaju6NIO9OSvDtH9vbuoO5": {
+      "id": "1AkxcIvBN5xxaju6NIO9OSvDtH9vbuoO5",
+      "name": "ויסות מניות הבנקים - אין ארוחות חינם [עושים היסטוריה].mp3",
+      "createdTime": "2026-12-20T08:42:25.878Z"
     },
     "1M78bep6P_gvzr0MJLF4buURa1Dsedu90": {
       "id": "1M78bep6P_gvzr0MJLF4buURa1Dsedu90",
