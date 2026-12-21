@@ -37,6 +37,8 @@
     "1r7aCL3Itmhu-bNq3cGxoiK1eWwAggw9d": {
       "name": "כללי",
       "subFolders": [
+        "1aiH3kYfzVvjlyRFRf64qfoNtB_iO_RxE",
+        "1g28bB_Du2xWz1gQFQu9CEwjuaboS3c0N",
         "1PylDR4Ww4X3RJUpoeAvrjsmwSx4Ru0kc",
         "1aHbnKobGXfj6jzCgRtZMQK0XfC0fqNka",
         "1qt9gZT8QUMfZbfgJRdpT-hKuXawQKLoD"
@@ -646,6 +648,30 @@
         "1c-Z7C5bVWmuM7vdNrQKknt-uCNYFy1xd"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1aiH3kYfzVvjlyRFRf64qfoNtB_iO_RxE": {
+      "name": "friendscast | פרינדסקאסט",
+      "subFolders": [],
+      "files": [
+        "1q9fzlgMMqQq7byJh78QVhSr8WVFhdSBS",
+        "1dOZ1vXA112ViiKTuU3BfhaRjkHBe0cOq",
+        "1lu8ZebgSuotdf-9FDD3wp18g9FVRX3Uu",
+        "1yhniRK_PsJg6l6l-YGz88uzGLykA-dFF",
+        "1EU3aip9vslRVTaklsRaPr7trohkuGJY-",
+        "14AV-FmpwxQoREAh5pZG_C5JLzARSebQJ",
+        "1KP743tXqbqr46-nck-JTjQ3eqCsrK87k"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1g28bB_Du2xWz1gQFQu9CEwjuaboS3c0N": {
+      "name": "בגג של יצחקי",
+      "subFolders": [],
+      "files": [
+        "14wjwR4PYfdUdFX98GZX1R-oXbFpB7Yhq"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -17402,6 +17428,14 @@
       "name": "לא תשכח",
       "subFolders": [],
       "files": [
+        "1jbobTEfqaDCvNv8QOsa0sdU0Y2x-wxZu",
+        "1F1z8Zf56zQIBeZDC4kiIxz2GVYGe4wZj",
+        "17PzfLs9BlJRsDOxqw78IsynxOT4zDyDr",
+        "1WCM6P45Sbw0SvCgx67pXY0_DwKkZQnmm",
+        "1rkjLm3RkkE91u9FfowPQ52yGP0jM4mSj",
+        "1SAmQ666iWyPytChM50y49tnuCBYAeSR1",
+        "11-poXhZJlotYXFZrey8VpAF3Xt3CWiLo",
+        "1EmyRoJTuGIuBh2BDn3NM7Rxzr8GuYK3q",
         "1oYuzoXNdqcpXU7z6QxILEnWOHpftE7Y8",
         "1qIDzTlEUEikyzhrKFPMFAldgXc3weVeD",
         "1Pu6IxqJOdzEbONZwT-vZwd7PADkEhZ_M",
@@ -32292,6 +32326,46 @@
       "id": "14b3lSHIr4TLxqNjelA12NiV_PsbnfLtw",
       "name": "מירי פורסט - ראיון גדול עם איש קטן - ניתאי יונה.mp3",
       "createdTime": "2025-10-23T17:27:31.490Z"
+    },
+    "1q9fzlgMMqQq7byJh78QVhSr8WVFhdSBS": {
+      "id": "1q9fzlgMMqQq7byJh78QVhSr8WVFhdSBS",
+      "name": "פרק 14.mp3",
+      "createdTime": "2026-12-21T12:59:49.542Z"
+    },
+    "1dOZ1vXA112ViiKTuU3BfhaRjkHBe0cOq": {
+      "id": "1dOZ1vXA112ViiKTuU3BfhaRjkHBe0cOq",
+      "name": "הודעה מיוחדת.mp3",
+      "createdTime": "2026-12-21T12:59:42.725Z"
+    },
+    "1lu8ZebgSuotdf-9FDD3wp18g9FVRX3Uu": {
+      "id": "1lu8ZebgSuotdf-9FDD3wp18g9FVRX3Uu",
+      "name": "פרק 15 לייב סיום העונה.mp3",
+      "createdTime": "2026-12-21T12:59:39.935Z"
+    },
+    "1yhniRK_PsJg6l6l-YGz88uzGLykA-dFF": {
+      "id": "1yhniRK_PsJg6l6l-YGz88uzGLykA-dFF",
+      "name": "פרק 1.mp3",
+      "createdTime": "2026-12-21T12:59:33.857Z"
+    },
+    "1EU3aip9vslRVTaklsRaPr7trohkuGJY-": {
+      "id": "1EU3aip9vslRVTaklsRaPr7trohkuGJY-",
+      "name": "פרק 2.mp3",
+      "createdTime": "2026-12-21T12:59:28.683Z"
+    },
+    "14AV-FmpwxQoREAh5pZG_C5JLzARSebQJ": {
+      "id": "14AV-FmpwxQoREAh5pZG_C5JLzARSebQJ",
+      "name": "פרק 3.mp3",
+      "createdTime": "2026-12-21T12:59:22.394Z"
+    },
+    "1KP743tXqbqr46-nck-JTjQ3eqCsrK87k": {
+      "id": "1KP743tXqbqr46-nck-JTjQ3eqCsrK87k",
+      "name": "פרק 4.mp3",
+      "createdTime": "2026-12-21T12:59:16.709Z"
+    },
+    "14wjwR4PYfdUdFX98GZX1R-oXbFpB7Yhq": {
+      "id": "14wjwR4PYfdUdFX98GZX1R-oXbFpB7Yhq",
+      "name": "פרק 43 - סקס עם קוסם והבלש שבטוח שאני הידיד ההומו של אשתי!!!.mp3",
+      "createdTime": "2026-12-21T11:36:45.444Z"
     },
     "1KWItGSy2SiIe5QewVrDFpyq0Q0MFLZUm": {
       "id": "1KWItGSy2SiIe5QewVrDFpyq0Q0MFLZUm",
@@ -107527,6 +107601,46 @@
       "id": "1E0dJcL5_AfNj-qLto42ihhb_1is3WIqH",
       "name": "פרק 00 הסכת חדש על השואה מהרגע שבו היא הסתיימה.mp3",
       "createdTime": "2025-11-06T18:44:44.207Z"
+    },
+    "1jbobTEfqaDCvNv8QOsa0sdU0Y2x-wxZu": {
+      "id": "1jbobTEfqaDCvNv8QOsa0sdU0Y2x-wxZu",
+      "name": "פרק 66 הילד מבוכנוואלד- סיפורו של ניצול השואה, ר' מיכאל אוריך - חלק א.mp3",
+      "createdTime": "2026-12-21T11:57:15.446Z"
+    },
+    "1F1z8Zf56zQIBeZDC4kiIxz2GVYGe4wZj": {
+      "id": "1F1z8Zf56zQIBeZDC4kiIxz2GVYGe4wZj",
+      "name": "פרק 67 הילד מבוכנוואלד- סיפורו של ניצול השואה, ר' מיכאל אוריך - חלק ב.mp3",
+      "createdTime": "2026-12-21T11:57:08.610Z"
+    },
+    "17PzfLs9BlJRsDOxqw78IsynxOT4zDyDr": {
+      "id": "17PzfLs9BlJRsDOxqw78IsynxOT4zDyDr",
+      "name": "פרק 68 תעלומת הקבר שבתוך הבונקר - מאיר בולקה (חלק ג').mp3",
+      "createdTime": "2026-12-21T11:57:01.956Z"
+    },
+    "1WCM6P45Sbw0SvCgx67pXY0_DwKkZQnmm": {
+      "id": "1WCM6P45Sbw0SvCgx67pXY0_DwKkZQnmm",
+      "name": "פרק 69 גבורה וצדק היסטורי - מאיר בולקה (חלק ד').mp3",
+      "createdTime": "2026-12-21T11:54:27.819Z"
+    },
+    "1rkjLm3RkkE91u9FfowPQ52yGP0jM4mSj": {
+      "id": "1rkjLm3RkkE91u9FfowPQ52yGP0jM4mSj",
+      "name": "פרק 70 מאה שנות זיכרון- עדותו של ניצול השואה, יוסי הרשקוביץ - חלק א'.mp3",
+      "createdTime": "2026-12-21T11:54:20.984Z"
+    },
+    "1SAmQ666iWyPytChM50y49tnuCBYAeSR1": {
+      "id": "1SAmQ666iWyPytChM50y49tnuCBYAeSR1",
+      "name": "פרק 71 כשפגשתי את מנגלה- עדותו של ניצול השואה, יוסי הרשקוביץ - חלק ב׳.mp3",
+      "createdTime": "2026-12-21T11:54:13.399Z"
+    },
+    "11-poXhZJlotYXFZrey8VpAF3Xt3CWiLo": {
+      "id": "11-poXhZJlotYXFZrey8VpAF3Xt3CWiLo",
+      "name": "פרק 73 צועדים בעקבות אבא- האחים בניש (חלק ב').mp3",
+      "createdTime": "2026-12-21T11:54:03.619Z"
+    },
+    "1EmyRoJTuGIuBh2BDn3NM7Rxzr8GuYK3q": {
+      "id": "1EmyRoJTuGIuBh2BDn3NM7Rxzr8GuYK3q",
+      "name": "פרק 74 חייב אדם לראות את עצמו- ניצול השואה אביגדור נוימן (חלק א').mp3",
+      "createdTime": "2026-12-21T11:53:55.835Z"
     },
     "1oYuzoXNdqcpXU7z6QxILEnWOHpftE7Y8": {
       "id": "1oYuzoXNdqcpXU7z6QxILEnWOHpftE7Y8",
