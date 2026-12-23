@@ -37,6 +37,7 @@
     "1r7aCL3Itmhu-bNq3cGxoiK1eWwAggw9d": {
       "name": "כללי",
       "subFolders": [
+        "1KC0nIYlN6X4IbR4tBYqFhEfdrtuzYVQ4",
         "1t1X13HUNK4MdIc8cKgDxovm76zgsrySr",
         "18YkfRHNF7HfFscHBRNhkgZZ09fF9fIge",
         "1h8URMnq2yIFROBqZG0mE0jmQTSQ43Up3",
@@ -659,6 +660,15 @@
       "processed": true,
       "subFoldersFetched": true
     },
+    "1KC0nIYlN6X4IbR4tBYqFhEfdrtuzYVQ4": {
+      "name": "סיפור חזק וטוב - הפודקאסט של ערן ניצן",
+      "subFolders": [],
+      "files": [
+        "1WzfidK0psaGo7DfQsPvIT_skDQPtHteD"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
     "1t1X13HUNK4MdIc8cKgDxovm76zgsrySr": {
       "name": "מיכה סטוקס מגיש: שוק ההון. בורסה. וול סטריט. השקעות. מסחר",
       "subFolders": [],
@@ -701,6 +711,8 @@
       "name": "התשובה עם דורון פישלר Hatshuva With Doron Fishler",
       "subFolders": [],
       "files": [
+        "19dFnjt2W3komZPsbCywjeyLr4-JQuC-3",
+        "1v3jD-2gz0rSB5QY6PbBxPF_FSrpvawk-",
         "1-4X1DlBYbz5Wt0qql_1XF7AT443X8Z_C",
         "1lY3KKTiW055ezLKAMrTm25TeYF_BxS9X"
       ],
@@ -32450,6 +32462,11 @@
       "name": "מירי פורסט - ראיון גדול עם איש קטן - ניתאי יונה.mp3",
       "createdTime": "2025-10-23T17:27:31.490Z"
     },
+    "1WzfidK0psaGo7DfQsPvIT_skDQPtHteD": {
+      "id": "1WzfidK0psaGo7DfQsPvIT_skDQPtHteD",
+      "name": "!הודעה חשובה- סיפור חזק וטוב עובר ל - עושים היסטוריה.mp3",
+      "createdTime": "2026-12-22T22:04:42.461Z"
+    },
     "1K-5n15NMsS4nu7LcM4xwkuAbjTRV4MST": {
       "id": "1K-5n15NMsS4nu7LcM4xwkuAbjTRV4MST",
       "name": "מתקפת הסייבר שנעלה אמריקאים מחוץ לפנסיה — 5 תעודות סל בבדיקה.mp3",
@@ -32519,6 +32536,16 @@
       "id": "1yRM9vtDudmlaPGZhauPzV1XP5GJtOuUn",
       "name": "עתיד האנושות הוא סולארפאנק (ש.ח.) [עושים טכנולוגיה].mp3",
       "createdTime": "2026-12-22T15:05:03.127Z"
+    },
+    "19dFnjt2W3komZPsbCywjeyLr4-JQuC-3": {
+      "id": "19dFnjt2W3komZPsbCywjeyLr4-JQuC-3",
+      "name": "איך לבחור- פרק לייב [התשובה].mp3",
+      "createdTime": "2026-12-23T00:22:39.043Z"
+    },
+    "1v3jD-2gz0rSB5QY6PbBxPF_FSrpvawk-": {
+      "id": "1v3jD-2gz0rSB5QY6PbBxPF_FSrpvawk-",
+      "name": "אידיוקרטיה א'- האם האנושות הופכת לטיפשה יותר- [התשובה].mp3",
+      "createdTime": "2026-12-23T00:20:37.462Z"
     },
     "1-4X1DlBYbz5Wt0qql_1XF7AT443X8Z_C": {
       "id": "1-4X1DlBYbz5Wt0qql_1XF7AT443X8Z_C",
