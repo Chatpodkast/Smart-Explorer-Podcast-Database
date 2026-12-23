@@ -37,6 +37,9 @@
     "1r7aCL3Itmhu-bNq3cGxoiK1eWwAggw9d": {
       "name": "כללי",
       "subFolders": [
+        "1YBVzxifMexzj2bb70fFc0y2YEx1ZUPi8",
+        "1hf9jqxxMtP-Bekm5yFsAgjo0JPmtF573",
+        "1AYGlPJtbKF1rWcUfkrqdlqdlF1dy2TeB",
         "1KC0nIYlN6X4IbR4tBYqFhEfdrtuzYVQ4",
         "1t1X13HUNK4MdIc8cKgDxovm76zgsrySr",
         "18YkfRHNF7HfFscHBRNhkgZZ09fF9fIge",
@@ -657,6 +660,44 @@
         "1c-Z7C5bVWmuM7vdNrQKknt-uCNYFy1xd"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1YBVzxifMexzj2bb70fFc0y2YEx1ZUPi8": {
+      "name": "חולמים ניו יורק New York Dreamers",
+      "subFolders": [],
+      "files": [
+        "1Dwev8jfMb9D0ogjCZPtEv8N1zivBtpD8",
+        "1sLV2yyrq7hn15SNBE8mEipcNt_4DSvJL",
+        "1h9fp1vy3OLO4pC-vlv5PaFHhe8VWvAoW"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1hf9jqxxMtP-Bekm5yFsAgjo0JPmtF573": {
+      "name": "שלושה שיודעים Three Who Know",
+      "subFolders": [],
+      "files": [
+        "1L6SauddjHd4qEMtIKvACw2XIz1DFKLDF",
+        "1CYc0S2E7pO6XN_m-SXbhb2q0iF6Y9wwe",
+        "1ohzAGVrUNizIa2WnB8XExtqKM1td0nC4",
+        "1kIEpsWBexgSeIPswO7_DKGAcaUCafJWI",
+        "1ihteMq6zkcb4Muz_9o7RKtu6i0yDqksu",
+        "1KkC6Sf0ErRK24O8Z490FUio-Yt5wm07Q",
+        "1j-s24nYM1-lz7752ybUviZ0A6Pw3NEtX",
+        "16FXtIX5JRxFbeer2H2-nSzg9CsrZ01vm",
+        "10HhFB-vGXlGEWijLINwWtSFJ40miBcR9",
+        "14CZkGRfBPzE2LjoFHixm7a2Gc_k18PSc"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1AYGlPJtbKF1rWcUfkrqdlqdlF1dy2TeB": {
+      "name": "היסטוריה עם יובל מלחי - קטעים",
+      "subFolders": [],
+      "files": [
+        "1ekCSit2LWZ3nvyHPIsoWVYmY1WJdOvXo"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -32461,6 +32502,76 @@
       "id": "14b3lSHIr4TLxqNjelA12NiV_PsbnfLtw",
       "name": "מירי פורסט - ראיון גדול עם איש קטן - ניתאי יונה.mp3",
       "createdTime": "2025-10-23T17:27:31.490Z"
+    },
+    "1Dwev8jfMb9D0ogjCZPtEv8N1zivBtpD8": {
+      "id": "1Dwev8jfMb9D0ogjCZPtEv8N1zivBtpD8",
+      "name": "עיזים ברחובות של ניו יורק- אורטל סעדון על ההסטוריה המרתקת של העיר הכי בעולם כפי שאף פעם לא שמעתם-חלק א׳ - Ortal Sadoun.mp3",
+      "createdTime": "2026-12-23T16:31:41.236Z"
+    },
+    "1sLV2yyrq7hn15SNBE8mEipcNt_4DSvJL": {
+      "id": "1sLV2yyrq7hn15SNBE8mEipcNt_4DSvJL",
+      "name": "הסיפורים הנפלאים והמצחיקים של ניו יורק- אורטל סעדון בפרק ב׳ לכל הדלוקים על העיר הגדולה- עם אורטל סעדון - Ortal Sadoun.mp3",
+      "createdTime": "2026-12-23T16:30:37.022Z"
+    },
+    "1h9fp1vy3OLO4pC-vlv5PaFHhe8VWvAoW": {
+      "id": "1h9fp1vy3OLO4pC-vlv5PaFHhe8VWvAoW",
+      "name": "המקומות שאסור להחמיץ בניו יורק, והאם בטוח היום לישראלים לבקר בעיר, עם אורטל סעדון  (פרק ג׳).mp3",
+      "createdTime": "2026-12-23T16:29:22.649Z"
+    },
+    "1L6SauddjHd4qEMtIKvACw2XIz1DFKLDF": {
+      "id": "1L6SauddjHd4qEMtIKvACw2XIz1DFKLDF",
+      "name": "בירה אחת איתי.mp3",
+      "createdTime": "2026-12-23T16:28:30.623Z"
+    },
+    "1CYc0S2E7pO6XN_m-SXbhb2q0iF6Y9wwe": {
+      "id": "1CYc0S2E7pO6XN_m-SXbhb2q0iF6Y9wwe",
+      "name": "אני (לא) שומע שוב ברגעי השלווה.mp3",
+      "createdTime": "2026-12-23T16:27:28.880Z"
+    },
+    "1ohzAGVrUNizIa2WnB8XExtqKM1td0nC4": {
+      "id": "1ohzAGVrUNizIa2WnB8XExtqKM1td0nC4",
+      "name": "לאן נעלמו כל הבנים-.mp3",
+      "createdTime": "2026-12-23T16:25:17.024Z"
+    },
+    "1kIEpsWBexgSeIPswO7_DKGAcaUCafJWI": {
+      "id": "1kIEpsWBexgSeIPswO7_DKGAcaUCafJWI",
+      "name": "רואים את הקולות.mp3",
+      "createdTime": "2026-12-23T16:22:24.089Z"
+    },
+    "1ihteMq6zkcb4Muz_9o7RKtu6i0yDqksu": {
+      "id": "1ihteMq6zkcb4Muz_9o7RKtu6i0yDqksu",
+      "name": "המחקר שבדק- האם מותר להשליך מגבונים לאסלה-.mp3",
+      "createdTime": "2026-12-23T16:19:24.201Z"
+    },
+    "1KkC6Sf0ErRK24O8Z490FUio-Yt5wm07Q": {
+      "id": "1KkC6Sf0ErRK24O8Z490FUio-Yt5wm07Q",
+      "name": "את הגשם תן רק בעיתו, ובאביב פזר לנו פרחים.mp3",
+      "createdTime": "2026-12-23T16:15:45.283Z"
+    },
+    "1j-s24nYM1-lz7752ybUviZ0A6Pw3NEtX": {
+      "id": "1j-s24nYM1-lz7752ybUviZ0A6Pw3NEtX",
+      "name": "האם הבגדים שאנחנו לובשים מסכנים אותנו-.mp3",
+      "createdTime": "2026-12-23T16:14:25.635Z"
+    },
+    "16FXtIX5JRxFbeer2H2-nSzg9CsrZ01vm": {
+      "id": "16FXtIX5JRxFbeer2H2-nSzg9CsrZ01vm",
+      "name": "מועדון קרב במעבדה.mp3",
+      "createdTime": "2026-12-23T16:13:03.057Z"
+    },
+    "10HhFB-vGXlGEWijLINwWtSFJ40miBcR9": {
+      "id": "10HhFB-vGXlGEWijLINwWtSFJ40miBcR9",
+      "name": "רובוט שאפשר לאכול.mp3",
+      "createdTime": "2026-12-23T16:11:28.828Z"
+    },
+    "14CZkGRfBPzE2LjoFHixm7a2Gc_k18PSc": {
+      "id": "14CZkGRfBPzE2LjoFHixm7a2Gc_k18PSc",
+      "name": "המחקר שגילה- מה הסרט האהוב עליכם אומר על האישיות שלכם.mp3",
+      "createdTime": "2026-12-23T16:10:14.862Z"
+    },
+    "1ekCSit2LWZ3nvyHPIsoWVYmY1WJdOvXo": {
+      "id": "1ekCSit2LWZ3nvyHPIsoWVYmY1WJdOvXo",
+      "name": "601- טילי כתף המראות ונחיתות - דני סעדון היה שם.mp3",
+      "createdTime": "2026-12-23T15:38:04.155Z"
     },
     "1WzfidK0psaGo7DfQsPvIT_skDQPtHteD": {
       "id": "1WzfidK0psaGo7DfQsPvIT_skDQPtHteD",
