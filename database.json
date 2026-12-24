@@ -37,6 +37,8 @@
     "1r7aCL3Itmhu-bNq3cGxoiK1eWwAggw9d": {
       "name": "כללי",
       "subFolders": [
+        "17axm5mZXJt2v2FM4oBIwGAcUjt4YPzL6",
+        "13dY1fvlFA3n3o33TBMSB9o6oL2ygMu2-",
         "1YBVzxifMexzj2bb70fFc0y2YEx1ZUPi8",
         "1hf9jqxxMtP-Bekm5yFsAgjo0JPmtF573",
         "1AYGlPJtbKF1rWcUfkrqdlqdlF1dy2TeB",
@@ -660,6 +662,33 @@
         "1c-Z7C5bVWmuM7vdNrQKknt-uCNYFy1xd"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "17axm5mZXJt2v2FM4oBIwGAcUjt4YPzL6": {
+      "name": "לשחרר את הדב",
+      "subFolders": [],
+      "files": [
+        "1Kc_2uJs0T5-mSjU8GNAVBRRg9qag10Ge",
+        "1yyu091WB3ITU4Lu6EU3dIgd_rrWxO5yt",
+        "1VbAMPWG_OcnpNSgugqi2YOCJf0KMruL8",
+        "1K0QBXdOm7YaJOau7x3sqaMhktYyx_L4f",
+        "1xf7cgipkUO7F41sRNbMrilNFUqiM5Js1",
+        "11xiW74XmKIg1kXToyv_Ix_c-NwhSH614",
+        "10RrTF_C7zzZb6cKyxCjM0GVRyXCOXxud",
+        "10VTE70KQWR7yt47aFPOZXlLMMlrrNfx8",
+        "1N1QQ8feYfDOX0IU-L_gi-5zgSSZdWEWZ",
+        "1Oq5m_NPGdUZiRXzXTndhR8kWTaD2qQVC"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "13dY1fvlFA3n3o33TBMSB9o6oL2ygMu2-": {
+      "name": "סערה מושלמת",
+      "subFolders": [],
+      "files": [
+        "18h7CvQ2kQd_59S5dXaoujPnL_-Q4RfFz"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -28916,7 +28945,6 @@
         "1TFydJPWgqqXd6cBKsc8m-dloMx_KzxIo",
         "1d83CkLss7vW0WhAKwN08K_Xn5j4fHe8V",
         "1u3nPRKbZCppGzSTYrsbO_qguuIJ_pXvC",
-        "1uNzQHsUZH3lS2c1B4ljLuU2G57WbyAht",
         "1w7wPQR0kALG07EtMWuVWTi6EmO3-LmtJ",
         "1A3qQwgSc3BG1cMebVus5BQDi8PAwmDNE",
         "1BoUPOu-QtZ6SGj5veZ2N6-RLLEycAXQv",
@@ -28929,13 +28957,10 @@
         "1wWC0wmBgWqn9_D_pvvxdadlrmGYTmhb9",
         "1ybU20c-_2lpc490zrDAoQMsfjAzufK1O",
         "1-_YBwhE-cOtpO_tDCK8ZZagDvetSVL60",
-        "12LtMnnVGRANhcaWdQ1Fr6HumDIIR0Mf9",
         "15MJeODFZjuKuti_7JK_vPJCIQ1Ef8sNE",
         "16IIhm2JkrAbFSd98q_JeKN_M70f012N-",
         "1AkjXxhCc0r3CPH1N2Y57EvG13UJpEij-",
         "1Hd4CWqddfG7VmGqGz5G3xlSqt_TWfJls",
-        "1KAy05wirwcHt9UcSGPPFes6Z4uAlaRRX",
-        "1XeC_hlpFfbtIQQ1cxwJ51WgZzH9EkCMU",
         "1r7u83lqinEZoF3yqaaxzgAsXcx_qpqYM",
         "1rzpLAOmsvbxM-CI-13jJtFgZLblNn8cH",
         "19ryRsPK51WG1T_TOPZGUvFABEJ5DykdK",
@@ -32502,6 +32527,61 @@
       "id": "14b3lSHIr4TLxqNjelA12NiV_PsbnfLtw",
       "name": "מירי פורסט - ראיון גדול עם איש קטן - ניתאי יונה.mp3",
       "createdTime": "2025-10-23T17:27:31.490Z"
+    },
+    "1Kc_2uJs0T5-mSjU8GNAVBRRg9qag10Ge": {
+      "id": "1Kc_2uJs0T5-mSjU8GNAVBRRg9qag10Ge",
+      "name": "פרק 473.mp3",
+      "createdTime": "2026-12-23T21:45:05.309Z"
+    },
+    "1yyu091WB3ITU4Lu6EU3dIgd_rrWxO5yt": {
+      "id": "1yyu091WB3ITU4Lu6EU3dIgd_rrWxO5yt",
+      "name": "פרק 474.mp3",
+      "createdTime": "2026-12-23T21:43:34.360Z"
+    },
+    "1VbAMPWG_OcnpNSgugqi2YOCJf0KMruL8": {
+      "id": "1VbAMPWG_OcnpNSgugqi2YOCJf0KMruL8",
+      "name": "פרק 475.mp3",
+      "createdTime": "2026-12-23T21:42:20.005Z"
+    },
+    "1K0QBXdOm7YaJOau7x3sqaMhktYyx_L4f": {
+      "id": "1K0QBXdOm7YaJOau7x3sqaMhktYyx_L4f",
+      "name": "פרק 476.mp3",
+      "createdTime": "2026-12-23T21:39:54.065Z"
+    },
+    "1xf7cgipkUO7F41sRNbMrilNFUqiM5Js1": {
+      "id": "1xf7cgipkUO7F41sRNbMrilNFUqiM5Js1",
+      "name": "פרק 477.mp3",
+      "createdTime": "2026-12-23T21:38:20.382Z"
+    },
+    "11xiW74XmKIg1kXToyv_Ix_c-NwhSH614": {
+      "id": "11xiW74XmKIg1kXToyv_Ix_c-NwhSH614",
+      "name": "פרק 478.mp3",
+      "createdTime": "2026-12-23T21:37:01.465Z"
+    },
+    "10RrTF_C7zzZb6cKyxCjM0GVRyXCOXxud": {
+      "id": "10RrTF_C7zzZb6cKyxCjM0GVRyXCOXxud",
+      "name": "פרק 479.mp3",
+      "createdTime": "2026-12-23T21:34:43.987Z"
+    },
+    "10VTE70KQWR7yt47aFPOZXlLMMlrrNfx8": {
+      "id": "10VTE70KQWR7yt47aFPOZXlLMMlrrNfx8",
+      "name": "פרק 480.mp3",
+      "createdTime": "2026-12-23T21:33:31.422Z"
+    },
+    "1N1QQ8feYfDOX0IU-L_gi-5zgSSZdWEWZ": {
+      "id": "1N1QQ8feYfDOX0IU-L_gi-5zgSSZdWEWZ",
+      "name": "פרק 481.mp3",
+      "createdTime": "2026-12-23T21:32:29.721Z"
+    },
+    "1Oq5m_NPGdUZiRXzXTndhR8kWTaD2qQVC": {
+      "id": "1Oq5m_NPGdUZiRXzXTndhR8kWTaD2qQVC",
+      "name": "פרק 482.mp3",
+      "createdTime": "2026-12-23T21:31:33.522Z"
+    },
+    "18h7CvQ2kQd_59S5dXaoujPnL_-Q4RfFz": {
+      "id": "18h7CvQ2kQd_59S5dXaoujPnL_-Q4RfFz",
+      "name": "50.20 הדבש, הוא מר.mp3",
+      "createdTime": "2026-12-23T19:54:00.124Z"
     },
     "1Dwev8jfMb9D0ogjCZPtEv8N1zivBtpD8": {
       "id": "1Dwev8jfMb9D0ogjCZPtEv8N1zivBtpD8",
@@ -144473,11 +144553,6 @@
       "name": "עותק של 090 - סוגר חשבון.mp3",
       "createdTime": "2026-12-12T21:01:56.484Z"
     },
-    "1uNzQHsUZH3lS2c1B4ljLuU2G57WbyAht": {
-      "id": "1uNzQHsUZH3lS2c1B4ljLuU2G57WbyAht",
-      "name": "עותק של 088 - כוח סוס.mp3",
-      "createdTime": "2026-12-12T21:01:56.484Z"
-    },
     "1w7wPQR0kALG07EtMWuVWTi6EmO3-LmtJ": {
       "id": "1w7wPQR0kALG07EtMWuVWTi6EmO3-LmtJ",
       "name": "עותק של 084 - קיסר אמריקה.mp3",
@@ -144538,11 +144613,6 @@
       "name": "עותק של 068 - בחזרה ל־2000 תרבות.mp3",
       "createdTime": "2026-12-12T21:01:49.937Z"
     },
-    "12LtMnnVGRANhcaWdQ1Fr6HumDIIR0Mf9": {
-      "id": "12LtMnnVGRANhcaWdQ1Fr6HumDIIR0Mf9",
-      "name": "עותק של 069 - בחזרה ל־2000 מוות.mp3",
-      "createdTime": "2026-12-12T21:01:49.937Z"
-    },
     "15MJeODFZjuKuti_7JK_vPJCIQ1Ef8sNE": {
       "id": "15MJeODFZjuKuti_7JK_vPJCIQ1Ef8sNE",
       "name": "עותק של 071 - אָר יוּ רֶדִי.mp3",
@@ -144561,16 +144631,6 @@
     "1Hd4CWqddfG7VmGqGz5G3xlSqt_TWfJls": {
       "id": "1Hd4CWqddfG7VmGqGz5G3xlSqt_TWfJls",
       "name": "עותק של 072 - דיסקו טרגדיה.mp3",
-      "createdTime": "2026-12-12T21:01:49.937Z"
-    },
-    "1KAy05wirwcHt9UcSGPPFes6Z4uAlaRRX": {
-      "id": "1KAy05wirwcHt9UcSGPPFes6Z4uAlaRRX",
-      "name": "עותק של 065 - מהפכה בפקודה.mp3",
-      "createdTime": "2026-12-12T21:01:49.937Z"
-    },
-    "1XeC_hlpFfbtIQQ1cxwJ51WgZzH9EkCMU": {
-      "id": "1XeC_hlpFfbtIQQ1cxwJ51WgZzH9EkCMU",
-      "name": "עותק של 066 - צ׳ה גווארה של אפריקה.mp3",
       "createdTime": "2026-12-12T21:01:49.937Z"
     },
     "1r7u83lqinEZoF3yqaaxzgAsXcx_qpqYM": {
