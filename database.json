@@ -3,6 +3,8 @@
     "1YvJzJJlKzKMunkYQWAqwFGK6VElIW-WT": {
       "name": "פודקאסטים - חדש",
       "subFolders": [
+        "1khtQSxWjjKJjWr2S7Vm8wvuhio4TEfmp",
+        "1bHVwxoJ_DAIRwOUVzfq4-4tT7FpYE9EA",
         "1F8uzYmYmHg0uAHts_NwCkLH-JaY2EoWd",
         "1qAPaNGomKmpz6nPnFeapbhikqEBX6p3B",
         "1r7aCL3Itmhu-bNq3cGxoiK1eWwAggw9d",
@@ -33,6 +35,34 @@
         "1rkNIWm2uZ3LKbmM1Qi1Gnefl3CWdrpIu"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1khtQSxWjjKJjWr2S7Vm8wvuhio4TEfmp": {
+      "name": "חולמים ניו יורק New York Dreamers",
+      "subFolders": [],
+      "files": [
+        "1PzUZQfBpXodyN9YNdh_YYDeusA5eDEk7",
+        "1srtxWm17ypgFFipqvJPRhfcWjvtlDXrd"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1bHVwxoJ_DAIRwOUVzfq4-4tT7FpYE9EA": {
+      "name": "על יד אחת עם איציק שאשו",
+      "subFolders": [],
+      "files": [
+        "1eGFaiUp45kFjfEZosOpzWROGAbkU1v6O",
+        "1bk4UUs2eaQY7jXIl6WzZtR0SPgeE5Mxt",
+        "1WYylbakZ-w7GuFUx7sSyn1ivXOXY-eNh",
+        "1bL-RA_-8XJ8gXS7Gu39731-RHL0Ajnla",
+        "1pEzrxMLfGGms5cmK5DGY7N5myBJSyQTt",
+        "1DuWGZiBCj_9KavxbfcsJHUcpQFgTw4X0",
+        "1LxLU_gR4WbPD11oFtJxRw3apdFMtnEgu",
+        "18eJqGJhuPfawIWqdG_NXwe2khunKZ8aO",
+        "1dUPeuNJ1-hd-danwtZN-c-LDC3JXueAs",
+        "1ieVdO_fcZkRKhhbwHAdWSbRFhhdUURan"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -573,6 +603,7 @@
     "1xOh1f6f6ydjGwzxFfIKWOhbdy4lqEU9L": {
       "name": "היסטוריה",
       "subFolders": [
+        "15OLNMxsSvV9nYIJLQ2qcldKoOAx5O_WG",
         "1oqCcFHXz-GnAeed6t7QJOhfD2tBqaCbc",
         "1rR3eV96M9PTySAMCqvc9I6wD6XNnWoGr",
         "1f6XH_MbViJrEZ0BFvoh7o0qeonjGKIEB",
@@ -21275,6 +21306,15 @@
       "processed": true,
       "subFoldersFetched": true
     },
+    "15OLNMxsSvV9nYIJLQ2qcldKoOAx5O_WG": {
+      "name": "על יד אחת עם איציק שאשו",
+      "subFolders": [],
+      "files": [
+        "1j5OBnQS0cXstoDEWpf3UQooqitZtvP1z"
+      ],
+      "processed": true,
+      "subFoldersFetched": true
+    },
     "1oqCcFHXz-GnAeed6t7QJOhfD2tBqaCbc": {
       "name": "מה יש בזה",
       "subFolders": [],
@@ -32466,6 +32506,66 @@
     }
   },
   "files": {
+    "1PzUZQfBpXodyN9YNdh_YYDeusA5eDEk7": {
+      "id": "1PzUZQfBpXodyN9YNdh_YYDeusA5eDEk7",
+      "name": "איך האי איי משבש את מערכות היחסים בין בני אדם ולמה הקלוד והצ׳אט לא מפסיקים להחמיא לכם, עם פרופ׳ מור נעמן מקורנל טק וכדורסלן עבר בהפועל תל-אביב.mp3",
+      "createdTime": "2026-12-24T22:39:41.880Z"
+    },
+    "1srtxWm17ypgFFipqvJPRhfcWjvtlDXrd": {
+      "id": "1srtxWm17ypgFFipqvJPRhfcWjvtlDXrd",
+      "name": "רוצים בן, בלונדיני וחכם- אין בעיה, עם ד״ר תומר זינגר.mp3",
+      "createdTime": "2026-12-24T22:38:34.463Z"
+    },
+    "1eGFaiUp45kFjfEZosOpzWROGAbkU1v6O": {
+      "id": "1eGFaiUp45kFjfEZosOpzWROGAbkU1v6O",
+      "name": "קומיקאים- סבסטיאן מניסקלקו - הקומיקאי שנשבע להיות חיית במה [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:56:51.033Z"
+    },
+    "1bk4UUs2eaQY7jXIl6WzZtR0SPgeE5Mxt": {
+      "id": "1bk4UUs2eaQY7jXIl6WzZtR0SPgeE5Mxt",
+      "name": "קומיקאים- אלי וונג - הקומיקאית הכי קטנה עם הפה הכי גדול [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:56:39.875Z"
+    },
+    "1WYylbakZ-w7GuFUx7sSyn1ivXOXY-eNh": {
+      "id": "1WYylbakZ-w7GuFUx7sSyn1ivXOXY-eNh",
+      "name": "קומיקאים- פטריס אוניל - הקומיקאי הכי מפחיד בתעשייה [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:56:28.006Z"
+    },
+    "1bL-RA_-8XJ8gXS7Gu39731-RHL0Ajnla": {
+      "id": "1bL-RA_-8XJ8gXS7Gu39731-RHL0Ajnla",
+      "name": "קומיקאים- אנדרו שולץ - הקומיקאי שהבין איך צוחקים היום [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:56:16.010Z"
+    },
+    "1pEzrxMLfGGms5cmK5DGY7N5myBJSyQTt": {
+      "id": "1pEzrxMLfGGms5cmK5DGY7N5myBJSyQTt",
+      "name": "שודים- איך גונבים מייפל במ-18 מיליון דולר- [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:56:02.716Z"
+    },
+    "1DuWGZiBCj_9KavxbfcsJHUcpQFgTw4X0": {
+      "id": "1DuWGZiBCj_9KavxbfcsJHUcpQFgTw4X0",
+      "name": "שודים- הפנסיונר שגנב מחברת הצעצועים המצליחה בעולם [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:55:51.122Z"
+    },
+    "1LxLU_gR4WbPD11oFtJxRw3apdFMtnEgu": {
+      "id": "1LxLU_gR4WbPD11oFtJxRw3apdFMtnEgu",
+      "name": "שודים- כמה אפשר לקבל בימינו על אסלה מזהב במצב טוב- [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:55:37.003Z"
+    },
+    "18eJqGJhuPfawIWqdG_NXwe2khunKZ8aO": {
+      "id": "18eJqGJhuPfawIWqdG_NXwe2khunKZ8aO",
+      "name": "שודים- חדר האוכל ייפתח ב-07-00, מיד בסיומו של השוד המזוין [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:55:27.193Z"
+    },
+    "1dUPeuNJ1-hd-danwtZN-c-LDC3JXueAs": {
+      "id": "1dUPeuNJ1-hd-danwtZN-c-LDC3JXueAs",
+      "name": "קומיקאים- ג'ף רוס - הקומיקאי שהחליט לקרוע (בכל המובנים) [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:54:23.367Z"
+    },
+    "1ieVdO_fcZkRKhhbwHAdWSbRFhhdUURan": {
+      "id": "1ieVdO_fcZkRKhhbwHAdWSbRFhhdUURan",
+      "name": "שודים- שוד בנעלי עקב [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:54:11.429Z"
+    },
     "1ePVO2rmxfPZ8Lz8ijWHsg20tT7XytAQf": {
       "id": "1ePVO2rmxfPZ8Lz8ijWHsg20tT7XytAQf",
       "name": "50.11 סוף העולם, סוף העולם.mp3",
@@ -123070,6 +123170,11 @@
       "id": "1vxTd9fVOp3w0Tx2Jj5ois56YQrRqFn9C",
       "name": " פרק 261  אתה לא משוגע, אתה פשוט אדם שלם.mp3",
       "createdTime": "2025-11-02T21:58:44.921Z"
+    },
+    "1j5OBnQS0cXstoDEWpf3UQooqitZtvP1z": {
+      "id": "1j5OBnQS0cXstoDEWpf3UQooqitZtvP1z",
+      "name": "הכרזה [על יד אחת].mp3",
+      "createdTime": "2026-12-24T20:47:28.405Z"
     },
     "1tgMw3A9RIyy1ojHv0ihGJH2rGPBhc8yq": {
       "id": "1tgMw3A9RIyy1ojHv0ihGJH2rGPBhc8yq",
