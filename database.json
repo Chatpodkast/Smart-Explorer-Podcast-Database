@@ -3,6 +3,7 @@
     "1YvJzJJlKzKMunkYQWAqwFGK6VElIW-WT": {
       "name": "פודקאסטים - חדש",
       "subFolders": [
+        "1q8Iiab5O1l4FLBhznkpTFfJZydzcrvBv",
         "1E2oMUXLU0C7Ri1oW8PCv_PBXENe8XhTu",
         "1FJTYzBvTkkgUCYwg4f9HLdby238szOrl",
         "1em4buhJO8-CHjj2s7VHIdppceKfUzm--",
@@ -50,6 +51,16 @@
         "1rkNIWm2uZ3LKbmM1Qi1Gnefl3CWdrpIu"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1q8Iiab5O1l4FLBhznkpTFfJZydzcrvBv": {
+      "name": "חדר המסחר",
+      "subFolders": [],
+      "files": [
+        "1FjlK1jHmumRbq7OoRE1wnEUZqhZGHi4i",
+        "1nBCRFG-QgKNDTGGxeTCThSkhjcw7FGHX"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -1168,6 +1179,7 @@
       "name": "התשובה עם דורון פישלר Hatshuva With Doron Fishler",
       "subFolders": [],
       "files": [
+        "1NmJ24yEyjR8r8EVLJDoqRx9zIo8L35kR",
         "19dFnjt2W3komZPsbCywjeyLr4-JQuC-3",
         "1v3jD-2gz0rSB5QY6PbBxPF_FSrpvawk-",
         "1-4X1DlBYbz5Wt0qql_1XF7AT443X8Z_C",
@@ -17522,6 +17534,9 @@
       "name": "התשובה",
       "subFolders": [],
       "files": [
+        "1KqtqkULh2sm-W-3-OOGN29aNJf743C2f",
+        "1uL5mDsg7GPCigQFI3R53Vt4tJzcPhw2Z",
+        "1kJMuItgBRLWaWcEDtbiL2M_oWo1M45Kw",
         "1Zwdmwz0tOF8AI0z1wKBtC9oS8zIWEo4c",
         "1pbhhMavUS1L_RUqRoTydc-WReNlMnqPT",
         "1qk-ZjlK8KSS8wb__uGEmW3JOv6qvA-1O",
@@ -18589,6 +18604,7 @@
         "1jYRIx56WcUJ9Q9PpEAWWPMjzGdG5Te3Z"
       ],
       "files": [
+        "1LFsuJgbT3G51HJneyeZrRFDarH6L_Tq1",
         "17ajXbTzwR1Kpamgs1p2uHJ3OObnqkzrM",
         "1cOo1zQZvaPDF3ferNgpq2m6ckxSxLXCM",
         "1bFLyxju0ep9O4-MN5qLmpWnUnDKeLHYa",
@@ -32765,6 +32781,16 @@
     }
   },
   "files": {
+    "1FjlK1jHmumRbq7OoRE1wnEUZqhZGHi4i": {
+      "id": "1FjlK1jHmumRbq7OoRE1wnEUZqhZGHi4i",
+      "name": "פרק 1 השקעות לאזרחי ארה-ב עם משה נכפולגר.mp3",
+      "createdTime": "2026-12-27T08:33:21.163Z"
+    },
+    "1nBCRFG-QgKNDTGGxeTCThSkhjcw7FGHX": {
+      "id": "1nBCRFG-QgKNDTGGxeTCThSkhjcw7FGHX",
+      "name": "פרק 2 איך להגן על המשפחה בלי לשלם כפול, עם איתי חיון - מנטור ומרצה לביטוח.mp3",
+      "createdTime": "2026-12-27T08:33:11.956Z"
+    },
     "1umTnO92LEqp6ppchm5LU52lF4B7tJcPb": {
       "id": "1umTnO92LEqp6ppchm5LU52lF4B7tJcPb",
       "name": "פרק 36.mp3",
@@ -34084,6 +34110,11 @@
       "id": "1yRM9vtDudmlaPGZhauPzV1XP5GJtOuUn",
       "name": "עתיד האנושות הוא סולארפאנק (ש.ח.) [עושים טכנולוגיה].mp3",
       "createdTime": "2026-12-22T15:05:03.127Z"
+    },
+    "1NmJ24yEyjR8r8EVLJDoqRx9zIo8L35kR": {
+      "id": "1NmJ24yEyjR8r8EVLJDoqRx9zIo8L35kR",
+      "name": "אידיוקרטיה ב'- האם הטכנולוגיה עושה אותנו טיפשים- [התשובה].mp3",
+      "createdTime": "2026-12-27T10:40:06.925Z"
     },
     "19dFnjt2W3komZPsbCywjeyLr4-JQuC-3": {
       "id": "19dFnjt2W3komZPsbCywjeyLr4-JQuC-3",
@@ -107665,6 +107696,21 @@
       "name": "פרק 01 רביד פלוטניק וגורי אלפי.mp3",
       "createdTime": "2025-09-16T18:44:19.755Z"
     },
+    "1KqtqkULh2sm-W-3-OOGN29aNJf743C2f": {
+      "id": "1KqtqkULh2sm-W-3-OOGN29aNJf743C2f",
+      "name": "פרק 178 אידיוקרטיה ב'- האם הטכנולוגיה עושה אותנו טיפשים.mp3",
+      "createdTime": "2026-12-27T11:41:15.281Z"
+    },
+    "1uL5mDsg7GPCigQFI3R53Vt4tJzcPhw2Z": {
+      "id": "1uL5mDsg7GPCigQFI3R53Vt4tJzcPhw2Z",
+      "name": "פרק 177 אידיוקרטיה א'- האם האנושות הופכת לטיפשה יותר.mp3",
+      "createdTime": "2026-12-27T11:44:21.406Z"
+    },
+    "1kJMuItgBRLWaWcEDtbiL2M_oWo1M45Kw": {
+      "id": "1kJMuItgBRLWaWcEDtbiL2M_oWo1M45Kw",
+      "name": "פרק 176 איך לבחור- פרק לייב.mp3",
+      "createdTime": "2026-12-27T11:47:07.767Z"
+    },
     "1Zwdmwz0tOF8AI0z1wKBtC9oS8zIWEo4c": {
       "id": "1Zwdmwz0tOF8AI0z1wKBtC9oS8zIWEo4c",
       "name": "פרק 175 סיזיפוס.mp3",
@@ -111949,6 +111995,11 @@
       "id": "1shZVnejxeipiAR9d1wp4PhEy73MiT5tI",
       "name": "035. ספיישל עצמאות עם טיפקס.mp3",
       "createdTime": "2026-01-03T21:25:06.521Z"
+    },
+    "1LFsuJgbT3G51HJneyeZrRFDarH6L_Tq1": {
+      "id": "1LFsuJgbT3G51HJneyeZrRFDarH6L_Tq1",
+      "name": "יום שישי הגיע - אביהו מדינה.mp3",
+      "createdTime": "2026-12-27T12:49:13.885Z"
     },
     "17ajXbTzwR1Kpamgs1p2uHJ3OObnqkzrM": {
       "id": "17ajXbTzwR1Kpamgs1p2uHJ3OObnqkzrM",
