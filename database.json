@@ -3,6 +3,7 @@
     "1YvJzJJlKzKMunkYQWAqwFGK6VElIW-WT": {
       "name": "פודקאסטים - חדש",
       "subFolders": [
+        "1E2oMUXLU0C7Ri1oW8PCv_PBXENe8XhTu",
         "1FJTYzBvTkkgUCYwg4f9HLdby238szOrl",
         "1em4buhJO8-CHjj2s7VHIdppceKfUzm--",
         "1oGG6TerIRIjV1at2POopgMfPU4Yetlkz",
@@ -49,6 +50,15 @@
         "1rkNIWm2uZ3LKbmM1Qi1Gnefl3CWdrpIu"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1E2oMUXLU0C7Ri1oW8PCv_PBXENe8XhTu": {
+      "name": "צמד רעים | יותם זמרי ואיתמר פליישמן",
+      "subFolders": [],
+      "files": [
+        "1umTnO92LEqp6ppchm5LU52lF4B7tJcPb"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -115,6 +125,16 @@
       "name": "קול הדור | פודקאסט שבועי אקטואלי עם הרב אברהם סתיו, תהילה פרידמן ורונ",
       "subFolders": [],
       "files": [
+        "1YDP4qcGu8n8Ub-tQPQTNdTbrYyL_nuP9",
+        "1MK3Ial0HPFfj6WgcbGOWKxnW7BlQo4Qn",
+        "1NzShyk9QxSWtNACWnlk4RWIAEVSXtqzV",
+        "1suN8aX-N7UFEgienuMj4HYchn6MB1cB3",
+        "1PUjYGRQYPEOXBYe5YrXppP8577gc1Fbn",
+        "1A4RFgKmbI67LbAzYEQ1o56YPFsZx6nOd",
+        "14Im8GZqiBp5TFKcJfI7zapONOA5iQ_N6",
+        "1WHDVsn4tqeI01mHXBOuoCzR3L7FCQwSf",
+        "1aEin5wH0xlj7WVZH8uJ1gXB7ylHasHQg",
+        "1izRjBAoEzcSTsYUZcFwcJp3kqx7CeZH_",
         "1xc2NWImFE10Y5hGydo61Dd1Lg_DG0LVU",
         "1NRSeEJgo5RX1w9HcUfdgV6uLNdCtHpx0",
         "1wW2aOF8FHWAk_cHCryK5X-v4ucECGaqO",
@@ -32745,6 +32765,11 @@
     }
   },
   "files": {
+    "1umTnO92LEqp6ppchm5LU52lF4B7tJcPb": {
+      "id": "1umTnO92LEqp6ppchm5LU52lF4B7tJcPb",
+      "name": "פרק 36.mp3",
+      "createdTime": "2026-12-27T01:40:39.676Z"
+    },
     "1_vUGlBJeDpVIzfS6kYEN2Jwc62t_2voW": {
       "id": "1_vUGlBJeDpVIzfS6kYEN2Jwc62t_2voW",
       "name": "כמה פעמים - רפי פרסקי.mp3",
@@ -32919,6 +32944,56 @@
       "id": "1OXYsJmw4So0fBOsSqenRzCHePnrFTI74",
       "name": "ויסות מניות הבנקים - אין ארוחות חינם [עושים היסטוריה].mp3",
       "createdTime": "2026-12-26T21:21:45.213Z"
+    },
+    "1YDP4qcGu8n8Ub-tQPQTNdTbrYyL_nuP9": {
+      "id": "1YDP4qcGu8n8Ub-tQPQTNdTbrYyL_nuP9",
+      "name": "פרק 5 - מתי ציוץ אחד בטוויטר שורף את המרחב הציבורי של כולנו-.mp3",
+      "createdTime": "2026-12-27T00:19:18.612Z"
+    },
+    "1MK3Ial0HPFfj6WgcbGOWKxnW7BlQo4Qn": {
+      "id": "1MK3Ial0HPFfj6WgcbGOWKxnW7BlQo4Qn",
+      "name": "פרק 6 - אם בן גביר היה מביא ביטחון מושלם, הייתם מצביעים לו- [עם שלמה פיוטרקובסקי].mp3",
+      "createdTime": "2026-12-27T00:17:46.893Z"
+    },
+    "1NzShyk9QxSWtNACWnlk4RWIAEVSXtqzV": {
+      "id": "1NzShyk9QxSWtNACWnlk4RWIAEVSXtqzV",
+      "name": "פרק 7 - תוכנית הקנטונים, משבר הרווחה והפלייליסט של אייל גולן [עם ליאורה לויאן].mp3",
+      "createdTime": "2026-12-27T00:17:32.230Z"
+    },
+    "1suN8aX-N7UFEgienuMj4HYchn6MB1cB3": {
+      "id": "1suN8aX-N7UFEgienuMj4HYchn6MB1cB3",
+      "name": "פרק 8 - האם המגזר נטש את מפלגת הציונות הדתית- (אורח- הרב שלמה הכט).mp3",
+      "createdTime": "2026-12-27T00:17:18.823Z"
+    },
+    "1PUjYGRQYPEOXBYe5YrXppP8577gc1Fbn": {
+      "id": "1PUjYGRQYPEOXBYe5YrXppP8577gc1Fbn",
+      "name": "פרק 9 - הגבול האדום שיפרק את מנגנון הפטור החרדי [אורחת- שבות רענן].mp3",
+      "createdTime": "2026-12-27T00:17:06.687Z"
+    },
+    "1A4RFgKmbI67LbAzYEQ1o56YPFsZx6nOd": {
+      "id": "1A4RFgKmbI67LbAzYEQ1o56YPFsZx6nOd",
+      "name": "פרק 10 - משקמה ברסלר בכותל ועד אלישע מדן- איך הפכה -אחדות- לנשק של הצד החלש-.mp3",
+      "createdTime": "2026-12-27T00:16:52.409Z"
+    },
+    "14Im8GZqiBp5TFKcJfI7zapONOA5iQ_N6": {
+      "id": "14Im8GZqiBp5TFKcJfI7zapONOA5iQ_N6",
+      "name": "פרק 11 - האם -בצלמו- באמת מאמינים בזכויות אדם, ולמה משפט נתניהו תוקע ממשלת אחדות- [אורח- יהודה פואה].mp3",
+      "createdTime": "2026-12-27T00:16:37.809Z"
+    },
+    "1WHDVsn4tqeI01mHXBOuoCzR3L7FCQwSf": {
+      "id": "1WHDVsn4tqeI01mHXBOuoCzR3L7FCQwSf",
+      "name": "פרק 12 - ממשלה עם המשותפת או יישור קו עם גוש נתניהו- האם נשאר עוד מקום לימין ממלכתי- [אורח- אלעד מלכא].mp3",
+      "createdTime": "2026-12-27T00:15:33.342Z"
+    },
+    "1aEin5wH0xlj7WVZH8uJ1gXB7ylHasHQg": {
+      "id": "1aEin5wH0xlj7WVZH8uJ1gXB7ylHasHQg",
+      "name": "פרק 13 - האם גוש השינוי ימכור את הציונות- [אורחת- פולי ברונשטיין].mp3",
+      "createdTime": "2026-12-27T00:14:39.159Z"
+    },
+    "1izRjBAoEzcSTsYUZcFwcJp3kqx7CeZH_": {
+      "id": "1izRjBAoEzcSTsYUZcFwcJp3kqx7CeZH_",
+      "name": "פרק 14 - על חסימות איילון, נטישת המילואימניקים והממשלה החדשה [אורח- חגי לובר].mp3",
+      "createdTime": "2026-12-27T00:13:48.960Z"
     },
     "1xc2NWImFE10Y5hGydo61Dd1Lg_DG0LVU": {
       "id": "1xc2NWImFE10Y5hGydo61Dd1Lg_DG0LVU",
