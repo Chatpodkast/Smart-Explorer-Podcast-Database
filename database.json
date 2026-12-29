@@ -3,6 +3,7 @@
     "1YvJzJJlKzKMunkYQWAqwFGK6VElIW-WT": {
       "name": "פודקאסטים - חדש",
       "subFolders": [
+        "1Fd51d6uTyLA90_7CopqduMi98wRQ7TIM",
         "1q8Iiab5O1l4FLBhznkpTFfJZydzcrvBv",
         "1E2oMUXLU0C7Ri1oW8PCv_PBXENe8XhTu",
         "1FJTYzBvTkkgUCYwg4f9HLdby238szOrl",
@@ -51,6 +52,31 @@
         "1rkNIWm2uZ3LKbmM1Qi1Gnefl3CWdrpIu"
       ],
       "files": [],
+      "processed": true,
+      "subFoldersFetched": true
+    },
+    "1Fd51d6uTyLA90_7CopqduMi98wRQ7TIM": {
+      "name": "קומיקאים בקמפוס | תל אביב 360",
+      "subFolders": [],
+      "files": [
+        "1flxL4tnGM-SesvCXUFEE2fQwYqjRCCXj",
+        "1G1r6gJApRgVvJ24e2hMUTiyEpR935V4B",
+        "15zquydoheukfaxrdbx-f_MukF8KXWSoP",
+        "1cOkmc5B7Ld8Hmd1XwE32A8en3hkRzK8E",
+        "1tX2ryozRuwryq4kRTgbL5xvJn5FFN6CZ",
+        "1AoofmqSP-k2LoK102ZjLrvFcfakb9xom",
+        "1y386fDT5Zb9kOA09y3P1_weZO5q8ngMM",
+        "12PtDhvR9Tnm-9CoYHVrtxL1tsROoNJf-",
+        "1OjFOF_nFH_eUI76TGRTCjWHSL-9uvXIk",
+        "1EhLznl4zbm13bO6fIkuZK0GFWhuxz9Kk",
+        "1LqawdPDR2Y02dK8gn0447s2QfGODE9Vv",
+        "19gKedw7zogILjvuznDWxXtN4JL6GrXHm",
+        "1O8g9vVH-XcjgEWI4nX5A9LD48knFp3HQ",
+        "1VfCSTn2LvsViZXfL-LqguifBXT-ryG8J",
+        "1Bm5n5Snkx6d22ilrDZLzZaBGCG5sq9vN",
+        "1F1NbCd4mjxCT3xTJszR9XBlGYox11CiD",
+        "14cncgQzCi28PiYrLpyqckkcoBXIBYx0S"
+      ],
       "processed": true,
       "subFoldersFetched": true
     },
@@ -20084,6 +20110,16 @@
       "name": "השקעות לעצלנים",
       "subFolders": [],
       "files": [
+        "12bY3KEzmkedTBH3ZBU2MI_UX2u71LhcW",
+        "1_pWhTWiY2vB1cf8e-NdK2tW3Tsif5AY8",
+        "1NrlLkqZxU4PGhrAoXb9_XXGaIgcPkVuQ",
+        "1nnYSmJpxPz4jAKLFhqdOpTDV6Dbf73os",
+        "1JlufrZ1TflJyrVNa2X2CCFv2S8ezNq8W",
+        "1M4Q6y24dFVU7ADAU4swO-lWmePzHjXNV",
+        "14FmsAgAPl1Ad1qAzm0JErczW8AM2A3mQ",
+        "1E9OMoDXS4oWRctwnunVdyHp6wZ3LPxpw",
+        "1g5TtNFdTKRqMnMiG91iRzwwtS7PP1Ban",
+        "14UUJBWVQstPOisAue97IjI8Bt6oYk4vv",
         "1s6kUzVEU1OmEqmx5ZmzzeEQvR3IsWzew",
         "1_5wAtrpWQeJp1vTn4zXevC-ZjE4F0IZM",
         "1uBfbNCCe9SILsgF34NtwU_y2xXbiCBka",
@@ -32790,6 +32826,91 @@
     }
   },
   "files": {
+    "1flxL4tnGM-SesvCXUFEE2fQwYqjRCCXj": {
+      "id": "1flxL4tnGM-SesvCXUFEE2fQwYqjRCCXj",
+      "name": "פרק 1 אמיר מויאל - -כפל משמעות-.mp3",
+      "createdTime": "2026-12-28T23:17:52.301Z"
+    },
+    "1G1r6gJApRgVvJ24e2hMUTiyEpR935V4B": {
+      "id": "1G1r6gJApRgVvJ24e2hMUTiyEpR935V4B",
+      "name": "פרק 2 אביעד לוטבק - -הגחכה-.mp3",
+      "createdTime": "2026-12-28T23:16:07.266Z"
+    },
+    "15zquydoheukfaxrdbx-f_MukF8KXWSoP": {
+      "id": "15zquydoheukfaxrdbx-f_MukF8KXWSoP",
+      "name": "פרק 3 הומור וכתיבה סאטירית.mp3",
+      "createdTime": "2026-12-28T23:14:31.903Z"
+    },
+    "1cOkmc5B7Ld8Hmd1XwE32A8en3hkRzK8E": {
+      "id": "1cOkmc5B7Ld8Hmd1XwE32A8en3hkRzK8E",
+      "name": "פרק 4 אתגר קרת על תהליך הכתיבה ל-החמישיה הקאמרית-.mp3",
+      "createdTime": "2026-12-28T23:12:57.669Z"
+    },
+    "1tX2ryozRuwryq4kRTgbL5xvJn5FFN6CZ": {
+      "id": "1tX2ryozRuwryq4kRTgbL5xvJn5FFN6CZ",
+      "name": "Modi Rosenfeld — Jewish comedy doesn't have to be schmatte.mp3",
+      "createdTime": "2026-12-28T23:11:10.264Z"
+    },
+    "1AoofmqSP-k2LoK102ZjLrvFcfakb9xom": {
+      "id": "1AoofmqSP-k2LoK102ZjLrvFcfakb9xom",
+      "name": "רחלי רוטנר - לחשוף את התחבולה.mp3",
+      "createdTime": "2026-12-28T23:10:01.861Z"
+    },
+    "1y386fDT5Zb9kOA09y3P1_weZO5q8ngMM": {
+      "id": "1y386fDT5Zb9kOA09y3P1_weZO5q8ngMM",
+      "name": "לאה לב — צחוק הוא תגובה לפאניקה.mp3",
+      "createdTime": "2026-12-28T23:08:10.062Z"
+    },
+    "12PtDhvR9Tnm-9CoYHVrtxL1tsROoNJf-": {
+      "id": "12PtDhvR9Tnm-9CoYHVrtxL1tsROoNJf-",
+      "name": "Chapter 8 - Yohay Sponder — comedians are superheroes.mp3",
+      "createdTime": "2026-12-28T23:04:32.827Z"
+    },
+    "1OjFOF_nFH_eUI76TGRTCjWHSL-9uvXIk": {
+      "id": "1OjFOF_nFH_eUI76TGRTCjWHSL-9uvXIk",
+      "name": "פרק 9 אור בוטבול – בדיחה טובה זה לגרד במקום הנכון.mp3",
+      "createdTime": "2026-12-28T23:00:34.454Z"
+    },
+    "1EhLznl4zbm13bO6fIkuZK0GFWhuxz9Kk": {
+      "id": "1EhLznl4zbm13bO6fIkuZK0GFWhuxz9Kk",
+      "name": "Chapter 10 - Gus Tate — Making it real makes it funny.mp3",
+      "createdTime": "2026-12-28T22:58:36.425Z"
+    },
+    "1LqawdPDR2Y02dK8gn0447s2QfGODE9Vv": {
+      "id": "1LqawdPDR2Y02dK8gn0447s2QfGODE9Vv",
+      "name": "פרק 11 יניב ביטון – חיקוי הוא מראה עקומה שחושפת אמת.mp3",
+      "createdTime": "2026-12-28T22:55:08.170Z"
+    },
+    "19gKedw7zogILjvuznDWxXtN4JL6GrXHm": {
+      "id": "19gKedw7zogILjvuznDWxXtN4JL6GrXHm",
+      "name": "פרק 12 עמרי הכהן – אלתור מצחיק הוא תוצר של הקשר וסנכרון.mp3",
+      "createdTime": "2026-12-28T22:50:49.285Z"
+    },
+    "1O8g9vVH-XcjgEWI4nX5A9LD48knFp3HQ": {
+      "id": "1O8g9vVH-XcjgEWI4nX5A9LD48knFp3HQ",
+      "name": "Chapter 13 - Raanan Hershberg — The comedian's instrument is the audience.mp3",
+      "createdTime": "2026-12-28T22:46:57.002Z"
+    },
+    "1VfCSTn2LvsViZXfL-LqguifBXT-ryG8J": {
+      "id": "1VfCSTn2LvsViZXfL-LqguifBXT-ryG8J",
+      "name": "פרק 14 אריאל וייסמן - צריך כאן יותר הומור מאתגר ולא מרצה.mp3",
+      "createdTime": "2026-12-28T22:44:27.388Z"
+    },
+    "1Bm5n5Snkx6d22ilrDZLzZaBGCG5sq9vN": {
+      "id": "1Bm5n5Snkx6d22ilrDZLzZaBGCG5sq9vN",
+      "name": "פרק 15 ) טל פרידמן – הפאנק של הקומדיה.mp3",
+      "createdTime": "2026-12-28T22:42:33.476Z"
+    },
+    "1F1NbCd4mjxCT3xTJszR9XBlGYox11CiD": {
+      "id": "1F1NbCd4mjxCT3xTJszR9XBlGYox11CiD",
+      "name": "פרק 16 ).mp3",
+      "createdTime": "2026-12-28T22:38:14.713Z"
+    },
+    "14cncgQzCi28PiYrLpyqckkcoBXIBYx0S": {
+      "id": "14cncgQzCi28PiYrLpyqckkcoBXIBYx0S",
+      "name": "פרק 17 ).mp3",
+      "createdTime": "2026-12-28T22:34:58.362Z"
+    },
     "1FjlK1jHmumRbq7OoRE1wnEUZqhZGHi4i": {
       "id": "1FjlK1jHmumRbq7OoRE1wnEUZqhZGHi4i",
       "name": "פרק 1 השקעות לאזרחי ארה-ב עם משה נכפולגר.mp3",
@@ -117899,6 +118020,56 @@
       "id": "1Ef9z7v2jrbEUArOyh3CQQhuxs1OOnLhZ",
       "name": "עד מתי נוכל לסחוב את החרדים על הגב.mp3",
       "createdTime": "2025-10-22T07:13:20.438Z"
+    },
+    "12bY3KEzmkedTBH3ZBU2MI_UX2u71LhcW": {
+      "id": "12bY3KEzmkedTBH3ZBU2MI_UX2u71LhcW",
+      "name": "פרק 105 מיליון שקלים בדמי ניהול (המחיר האמיתי של קופות הגמל).mp3",
+      "createdTime": "2026-12-28T21:09:37.656Z"
+    },
+    "1_pWhTWiY2vB1cf8e-NdK2tW3Tsif5AY8": {
+      "id": "1_pWhTWiY2vB1cf8e-NdK2tW3Tsif5AY8",
+      "name": "פרק #106 - 5 דגלים אדומים בהשקעות.mp3",
+      "createdTime": "2026-12-28T21:08:29.110Z"
+    },
+    "1NrlLkqZxU4PGhrAoXb9_XXGaIgcPkVuQ": {
+      "id": "1NrlLkqZxU4PGhrAoXb9_XXGaIgcPkVuQ",
+      "name": "פרק #107 - מפוטרי הייטק ומניות.mp3",
+      "createdTime": "2026-12-28T21:05:33.414Z"
+    },
+    "1nnYSmJpxPz4jAKLFhqdOpTDV6Dbf73os": {
+      "id": "1nnYSmJpxPz4jAKLFhqdOpTDV6Dbf73os",
+      "name": "פרק #108 - מלכודת המינוף.mp3",
+      "createdTime": "2026-12-28T21:02:26.404Z"
+    },
+    "1JlufrZ1TflJyrVNa2X2CCFv2S8ezNq8W": {
+      "id": "1JlufrZ1TflJyrVNa2X2CCFv2S8ezNq8W",
+      "name": "פרק #109 - משכנתא לזוכי מחיר למשתכן.mp3",
+      "createdTime": "2026-12-28T21:01:26.307Z"
+    },
+    "1M4Q6y24dFVU7ADAU4swO-lWmePzHjXNV": {
+      "id": "1M4Q6y24dFVU7ADAU4swO-lWmePzHjXNV",
+      "name": "פרק #110 - יש במה לקצץ!.mp3",
+      "createdTime": "2026-12-28T21:00:27.233Z"
+    },
+    "14FmsAgAPl1Ad1qAzm0JErczW8AM2A3mQ": {
+      "id": "14FmsAgAPl1Ad1qAzm0JErczW8AM2A3mQ",
+      "name": "פרק #111 - בועת הבינה המלאכותית.mp3",
+      "createdTime": "2026-12-28T20:59:21.243Z"
+    },
+    "1E9OMoDXS4oWRctwnunVdyHp6wZ3LPxpw": {
+      "id": "1E9OMoDXS4oWRctwnunVdyHp6wZ3LPxpw",
+      "name": "פרק #112 - ביום של הפצצה (הכלכלית).mp3",
+      "createdTime": "2026-12-28T20:57:46.299Z"
+    },
+    "1g5TtNFdTKRqMnMiG91iRzwwtS7PP1Ban": {
+      "id": "1g5TtNFdTKRqMnMiG91iRzwwtS7PP1Ban",
+      "name": "פרק 113 🎲 עניין של מזל.mp3",
+      "createdTime": "2026-12-28T20:56:28.800Z"
+    },
+    "14UUJBWVQstPOisAue97IjI8Bt6oYk4vv": {
+      "id": "14UUJBWVQstPOisAue97IjI8Bt6oYk4vv",
+      "name": "פרק 114 📅 צ'קליסט דצמבר.mp3",
+      "createdTime": "2026-12-28T20:54:47.585Z"
     },
     "1s6kUzVEU1OmEqmx5ZmzzeEQvR3IsWzew": {
       "id": "1s6kUzVEU1OmEqmx5ZmzzeEQvR3IsWzew",
