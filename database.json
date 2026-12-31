@@ -1553,6 +1553,7 @@
       "name": "צמד רעים",
       "subFolders": [],
       "files": [
+        "1Mg5QJQhNpmMeFtZRMfORekjCunmGNaBJ",
         "1sqOIcgHIUHG3QC8aGjCGoQ3672gKwwPy",
         "1PW-j6yQUXEWo0_Yyd5bJW5tUbjPE87JY",
         "164_G7boXaCzJ1izCvN7vsA0L7TKqqebq",
@@ -4519,6 +4520,26 @@
       "name": "הפודקאסט של דניאל דושי",
       "subFolders": [],
       "files": [
+        "1d5KtdALicwcVX3EET52IBlp4XpKjOetw",
+        "1ucaBnuqBhUImD-LePmHaC7gT9cCSMoM_",
+        "19DCS3plCLCjhlMEoNqP2nFW2ZDGE8uTY",
+        "1tWTPivt4w9_nLhpDf2iLqDSfXgvl__vg",
+        "1lUW4GzvuhY1iURGjJHbQG_LsZzoI3Maz",
+        "1JcBwg5HCix_3YO-JZwSsOQTH10S9whWD",
+        "1vax9PiPLULGGzvdredE27JnlGix3wVIK",
+        "1iy1foxAMCV-QkZ7ccnmkAZ_BCs9pVNXe",
+        "1PvU_IPuIOgaWYq9VyJjlT8jMMtZGMfGA",
+        "1Rc3jdVeJcu46HU9vZZHWnmX-RJXXh381",
+        "1Jy4-Z39txu4SLjcQOVGeKwBj_XFDXOGa",
+        "1Z35RPwifodMTBu8Lu6QoyLtB-qedVH8Z",
+        "1zGqwKQ_2_rfCrGXeSlOIMACVDG82vf7q",
+        "1DlSa7yuN8uecp_flI7KXX4uMqTw3tSnj",
+        "1Db05_L9-wQM1wC7WG7-anedDBreKhdms",
+        "1z-5iNeO6EIoeSfStLheSU1RKmgwbW2B6",
+        "13mgCbQyiDdnCFeWo-VXjHvIlq9GaSEea",
+        "1jKM7gFOK2hIubnGof74hZhni6mhrM4VX",
+        "1mAkH7A0EYuJsKn13vrgkVxRaK7mDWeeg",
+        "1aaTcQ6-Vb1VKBTdP641WjO9eo0paU8Px",
         "15tF7v593jX0oTiMU4demE9GsAqefRrEV",
         "16psSTJtqqLgGF_p98zRRbJ3guJ2DR4wq",
         "1SvlD5OwKvSi_7xIWk9ttE8VLfxSMNUb-",
@@ -35523,6 +35544,11 @@
       "name": "עותק של [עושים תוכנה] מצילים חיי אדם באמצעות Deep Learning.mp3",
       "createdTime": "2026-11-03T09:57:29.366Z"
     },
+    "1Mg5QJQhNpmMeFtZRMfORekjCunmGNaBJ": {
+      "id": "1Mg5QJQhNpmMeFtZRMfORekjCunmGNaBJ",
+      "name": "פרק 38 של צמד רעים.mp3",
+      "createdTime": "2026-12-31T14:28:22.042Z"
+    },
     "1sqOIcgHIUHG3QC8aGjCGoQ3672gKwwPy": {
       "id": "1sqOIcgHIUHG3QC8aGjCGoQ3672gKwwPy",
       "name": "פרק 33.mp3",
@@ -47437,6 +47463,106 @@
       "id": "1qs78tU3-i9dp3VEJzdok7g4eNxPFqhUz",
       "name": "פרק 1 - מה קרה לשמאל.mp3",
       "createdTime": "2026-01-04T02:24:16.263Z"
+    },
+    "1d5KtdALicwcVX3EET52IBlp4XpKjOetw": {
+      "id": "1d5KtdALicwcVX3EET52IBlp4XpKjOetw",
+      "name": "#290 - פרופ' ירון זליכה 5.mp3",
+      "createdTime": "2026-12-31T14:21:32.943Z"
+    },
+    "1ucaBnuqBhUImD-LePmHaC7gT9cCSMoM_": {
+      "id": "1ucaBnuqBhUImD-LePmHaC7gT9cCSMoM_",
+      "name": "#291 - ד-ר עינת וילף 4.mp3",
+      "createdTime": "2026-12-31T14:17:23.951Z"
+    },
+    "19DCS3plCLCjhlMEoNqP2nFW2ZDGE8uTY": {
+      "id": "19DCS3plCLCjhlMEoNqP2nFW2ZDGE8uTY",
+      "name": "#292 - ד-ר מיכאל אבולעפיה 2.mp3",
+      "createdTime": "2026-12-31T14:13:31.509Z"
+    },
+    "1tWTPivt4w9_nLhpDf2iLqDSfXgvl__vg": {
+      "id": "1tWTPivt4w9_nLhpDf2iLqDSfXgvl__vg",
+      "name": "#293 - גון בן ארי 2.mp3",
+      "createdTime": "2026-12-31T14:07:31.173Z"
+    },
+    "1lUW4GzvuhY1iURGjJHbQG_LsZzoI3Maz": {
+      "id": "1lUW4GzvuhY1iURGjJHbQG_LsZzoI3Maz",
+      "name": "#294 - איתי תורג'מן 2.mp3",
+      "createdTime": "2026-12-31T14:03:32.713Z"
+    },
+    "1JcBwg5HCix_3YO-JZwSsOQTH10S9whWD": {
+      "id": "1JcBwg5HCix_3YO-JZwSsOQTH10S9whWD",
+      "name": "#295 - מלך זילברשלג.mp3",
+      "createdTime": "2026-12-31T13:59:33.342Z"
+    },
+    "1vax9PiPLULGGzvdredE27JnlGix3wVIK": {
+      "id": "1vax9PiPLULGGzvdredE27JnlGix3wVIK",
+      "name": "#296 - בצלאל סמוטריץ'.mp3",
+      "createdTime": "2026-12-31T13:54:38.829Z"
+    },
+    "1iy1foxAMCV-QkZ7ccnmkAZ_BCs9pVNXe": {
+      "id": "1iy1foxAMCV-QkZ7ccnmkAZ_BCs9pVNXe",
+      "name": "#297 - דוד שוקן.mp3",
+      "createdTime": "2026-12-31T13:51:18.710Z"
+    },
+    "1PvU_IPuIOgaWYq9VyJjlT8jMMtZGMfGA": {
+      "id": "1PvU_IPuIOgaWYq9VyJjlT8jMMtZGMfGA",
+      "name": "#298 - אלון אולמן.mp3",
+      "createdTime": "2026-12-31T13:44:35.926Z"
+    },
+    "1Rc3jdVeJcu46HU9vZZHWnmX-RJXXh381": {
+      "id": "1Rc3jdVeJcu46HU9vZZHWnmX-RJXXh381",
+      "name": "#299 - בן סמוחה 2.mp3",
+      "createdTime": "2026-12-31T13:39:56.715Z"
+    },
+    "1Jy4-Z39txu4SLjcQOVGeKwBj_XFDXOGa": {
+      "id": "1Jy4-Z39txu4SLjcQOVGeKwBj_XFDXOGa",
+      "name": "#310 - ד-ר קרן בן יצחק 3.mp3",
+      "createdTime": "2026-12-31T13:36:08.463Z"
+    },
+    "1Z35RPwifodMTBu8Lu6QoyLtB-qedVH8Z": {
+      "id": "1Z35RPwifodMTBu8Lu6QoyLtB-qedVH8Z",
+      "name": "#311 - ד-ר דן שפטן 5.mp3",
+      "createdTime": "2026-12-31T13:29:46.248Z"
+    },
+    "1zGqwKQ_2_rfCrGXeSlOIMACVDG82vf7q": {
+      "id": "1zGqwKQ_2_rfCrGXeSlOIMACVDG82vf7q",
+      "name": "#312 - פרופ' דוד פסיג 3.mp3",
+      "createdTime": "2026-12-31T13:24:43.417Z"
+    },
+    "1DlSa7yuN8uecp_flI7KXX4uMqTw3tSnj": {
+      "id": "1DlSa7yuN8uecp_flI7KXX4uMqTw3tSnj",
+      "name": "#313 - עו-ד ציון אמיר 3.mp3",
+      "createdTime": "2026-12-31T13:21:17.232Z"
+    },
+    "1Db05_L9-wQM1wC7WG7-anedDBreKhdms": {
+      "id": "1Db05_L9-wQM1wC7WG7-anedDBreKhdms",
+      "name": "#314 - גיא מרוז.mp3",
+      "createdTime": "2026-12-31T13:16:09.861Z"
+    },
+    "1z-5iNeO6EIoeSfStLheSU1RKmgwbW2B6": {
+      "id": "1z-5iNeO6EIoeSfStLheSU1RKmgwbW2B6",
+      "name": "#315 - ד-ר אודי לוי.mp3",
+      "createdTime": "2026-12-31T13:11:57.608Z"
+    },
+    "13mgCbQyiDdnCFeWo-VXjHvIlq9GaSEea": {
+      "id": "13mgCbQyiDdnCFeWo-VXjHvIlq9GaSEea",
+      "name": "#316 - ד-ר מרדכי קידר 5.mp3",
+      "createdTime": "2026-12-31T13:09:18.632Z"
+    },
+    "1jKM7gFOK2hIubnGof74hZhni6mhrM4VX": {
+      "id": "1jKM7gFOK2hIubnGof74hZhni6mhrM4VX",
+      "name": "#317 - מיכה קובי 2.mp3",
+      "createdTime": "2026-12-31T13:04:56.912Z"
+    },
+    "1mAkH7A0EYuJsKn13vrgkVxRaK7mDWeeg": {
+      "id": "1mAkH7A0EYuJsKn13vrgkVxRaK7mDWeeg",
+      "name": "#318 - טליה יוסף.mp3",
+      "createdTime": "2026-12-31T13:00:16.431Z"
+    },
+    "1aaTcQ6-Vb1VKBTdP641WjO9eo0paU8Px": {
+      "id": "1aaTcQ6-Vb1VKBTdP641WjO9eo0paU8Px",
+      "name": "#319 - פרופ' רחל אליאור 4.mp3",
+      "createdTime": "2026-12-31T12:57:16.712Z"
     },
     "15tF7v593jX0oTiMU4demE9GsAqefRrEV": {
       "id": "15tF7v593jX0oTiMU4demE9GsAqefRrEV",
